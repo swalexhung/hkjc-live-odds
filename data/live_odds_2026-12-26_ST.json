@@ -1,0 +1,6690 @@
+{
+  "race_date": "2026-12-26",
+  "venue": "ST",
+  "updated_at": "2026-12-26T14:19:50+08:00",
+  "last_trigger_tag": "R5-15m",
+  "next_race_no": 1,
+  "races": {
+    "1": {
+      "post_time": "12:30",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:50:10+08:00",
+          "hkjc_updated_at": "2026-12-26T01:45:51.277+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 8.9,
+              "pla": 3.4
+            },
+            "2": {
+              "win": 4.5,
+              "pla": 1.9
+            },
+            "3": {
+              "win": 6.1,
+              "pla": 2.1
+            },
+            "4": {
+              "win": 18.0,
+              "pla": 5.0
+            },
+            "5": {
+              "win": 19.0,
+              "pla": 5.9
+            },
+            "6": {
+              "win": 15.0,
+              "pla": 4.4
+            },
+            "7": {
+              "win": 7.5,
+              "pla": 2.9
+            },
+            "8": {
+              "win": 14.0,
+              "pla": 3.9
+            },
+            "9": {
+              "win": 7.8,
+              "pla": 2.6
+            },
+            "10": {
+              "win": 43.0,
+              "pla": 10.0
+            },
+            "11": {
+              "win": 46.0,
+              "pla": 10.0
+            },
+            "12": {
+              "win": 24.0,
+              "pla": 6.7
+            },
+            "13": {
+              "win": 13.0,
+              "pla": 4.3
+            },
+            "14": {
+              "win": 18.0,
+              "pla": 4.7
+            }
+          },
+          "top4_q_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              8,
+              2,
+              13
+            ],
+            "pairs": {
+              "6-8": 110.0,
+              "6-2": 26.0,
+              "6-13": 167.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              8,
+              2,
+              13
+            ],
+            "pairs": {
+              "6-8": 32.0,
+              "6-2": 10.0,
+              "6-13": 52.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:44:00.153+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 9.3,
+              "pla": 3.4
+            },
+            "2": {
+              "win": 4.0,
+              "pla": 1.6
+            },
+            "3": {
+              "win": 6.1,
+              "pla": 2.2
+            },
+            "4": {
+              "win": 21.0,
+              "pla": 6.0
+            },
+            "5": {
+              "win": 20.0,
+              "pla": 6.2
+            },
+            "6": {
+              "win": 13.0,
+              "pla": 4.4
+            },
+            "7": {
+              "win": 8.0,
+              "pla": 2.7
+            },
+            "8": {
+              "win": 12.0,
+              "pla": 3.6
+            },
+            "9": {
+              "win": 7.7,
+              "pla": 2.6
+            },
+            "10": {
+              "win": 47.0,
+              "pla": 11.0
+            },
+            "11": {
+              "win": 51.0,
+              "pla": 12.0
+            },
+            "12": {
+              "win": 25.0,
+              "pla": 6.8
+            },
+            "13": {
+              "win": 15.0,
+              "pla": 4.5
+            },
+            "14": {
+              "win": 20.0,
+              "pla": 5.3
+            }
+          },
+          "top4_q_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              8,
+              2,
+              13
+            ],
+            "pairs": {
+              "6-8": 99.0,
+              "6-2": 26.0,
+              "6-13": 134.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              8,
+              2,
+              13
+            ],
+            "pairs": {
+              "6-8": 28.0,
+              "6-2": 9.3,
+              "6-13": 41.0
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T12:40:59.930+08:00",
+          "sell_status": "STOP_SELL",
+          "runners": {
+            "1": {
+              "win": 7.1,
+              "pla": 2.4
+            },
+            "2": {
+              "win": 3.2,
+              "pla": 1.6
+            },
+            "3": {
+              "win": null,
+              "pla": null
+            },
+            "4": {
+              "win": 27.0,
+              "pla": 7.5
+            },
+            "5": {
+              "win": 31.0,
+              "pla": 10.0
+            },
+            "6": {
+              "win": 7.8,
+              "pla": 2.5
+            },
+            "7": {
+              "win": 6.4,
+              "pla": 2.2
+            },
+            "8": {
+              "win": 9.3,
+              "pla": 2.5
+            },
+            "9": {
+              "win": 10.0,
+              "pla": 2.7
+            },
+            "10": {
+              "win": 69.0,
+              "pla": 17.0
+            },
+            "11": {
+              "win": 76.0,
+              "pla": 20.0
+            },
+            "12": {
+              "win": 10.0,
+              "pla": 3.0
+            },
+            "13": {
+              "win": 21.0,
+              "pla": 5.6
+            },
+            "14": {
+              "win": 29.0,
+              "pla": 6.9
+            }
+          },
+          "top4_q_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              8,
+              2,
+              13
+            ],
+            "pairs": {
+              "6-8": 38.0,
+              "6-2": 13.0,
+              "6-13": 95.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              8,
+              2,
+              13
+            ],
+            "pairs": {
+              "6-8": 11.0,
+              "6-2": 5.6,
+              "6-13": 27.0
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T12:40:59.930+08:00",
+          "sell_status": "STOP_SELL",
+          "runners": {
+            "1": {
+              "win": 7.1,
+              "pla": 2.4
+            },
+            "2": {
+              "win": 3.2,
+              "pla": 1.6
+            },
+            "3": {
+              "win": null,
+              "pla": null
+            },
+            "4": {
+              "win": 27.0,
+              "pla": 7.5
+            },
+            "5": {
+              "win": 31.0,
+              "pla": 10.0
+            },
+            "6": {
+              "win": 7.8,
+              "pla": 2.5
+            },
+            "7": {
+              "win": 6.4,
+              "pla": 2.2
+            },
+            "8": {
+              "win": 9.3,
+              "pla": 2.5
+            },
+            "9": {
+              "win": 10.0,
+              "pla": 2.7
+            },
+            "10": {
+              "win": 69.0,
+              "pla": 17.0
+            },
+            "11": {
+              "win": 76.0,
+              "pla": 20.0
+            },
+            "12": {
+              "win": 10.0,
+              "pla": 3.0
+            },
+            "13": {
+              "win": 21.0,
+              "pla": 5.6
+            },
+            "14": {
+              "win": 29.0,
+              "pla": 6.9
+            }
+          },
+          "top4_q_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              8,
+              2,
+              13
+            ],
+            "pairs": {
+              "6-8": 38.0,
+              "6-2": 13.0,
+              "6-13": 95.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              8,
+              2,
+              13
+            ],
+            "pairs": {
+              "6-8": 11.0,
+              "6-2": 5.6,
+              "6-13": 27.0
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "疾風財子",
+          "win_odds": 7.1,
+          "place_odds": 2.4,
+          "win_drop_vs_0300_pct": -20.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "萬里雲",
+          "win_odds": 3.2,
+          "place_odds": 1.6,
+          "win_drop_vs_0300_pct": -28.9,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "大才",
+          "win_odds": 6.1,
+          "place_odds": 2.2,
+          "win_drop_vs_0300_pct": null,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "電子騰飛",
+          "win_odds": 27.0,
+          "place_odds": 7.5,
+          "win_drop_vs_0300_pct": 50.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "前衛火影",
+          "win_odds": 31.0,
+          "place_odds": 10.0,
+          "win_drop_vs_0300_pct": 63.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "錶之無限",
+          "win_odds": 7.8,
+          "place_odds": 2.5,
+          "win_drop_vs_0300_pct": -48.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "海鑽石",
+          "win_odds": 6.4,
+          "place_odds": 2.2,
+          "win_drop_vs_0300_pct": -14.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "明亮光輝",
+          "win_odds": 9.3,
+          "place_odds": 2.5,
+          "win_drop_vs_0300_pct": -33.6,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "牛精豪情",
+          "win_odds": 10.0,
+          "place_odds": 2.7,
+          "win_drop_vs_0300_pct": 28.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "摘星聲升",
+          "win_odds": 69.0,
+          "place_odds": 17.0,
+          "win_drop_vs_0300_pct": 60.5,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "桃花多",
+          "win_odds": 76.0,
+          "place_odds": 20.0,
+          "win_drop_vs_0300_pct": 65.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "八里旺",
+          "win_odds": 10.0,
+          "place_odds": 3.0,
+          "win_drop_vs_0300_pct": -58.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "快樂寶寶",
+          "win_odds": 21.0,
+          "place_odds": 5.6,
+          "win_drop_vs_0300_pct": 61.5,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "紅旺繽紛",
+          "win_odds": 29.0,
+          "place_odds": 6.9,
+          "win_drop_vs_0300_pct": 61.1,
+          "win_drop_vs_t15_pct": null
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 6,
+        "top4": [
+          6,
+          8,
+          2,
+          13
+        ],
+        "pairs": {
+          "6-8": 38.0,
+          "6-2": 13.0,
+          "6-13": 95.0
+        }
+      },
+      "last_sell_status": "STOP_SELL",
+      "top4_qp_odds": {
+        "banker": 6,
+        "top4": [
+          6,
+          8,
+          2,
+          13
+        ],
+        "pairs": {
+          "6-8": 11.0,
+          "6-2": 5.6,
+          "6-13": 27.0
+        }
+      }
+    },
+    "2": {
+      "post_time": "13:00",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:12+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:59.683+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 9.3,
+              "pla": 4.3
+            },
+            "2": {
+              "win": 8.3,
+              "pla": 2.9
+            },
+            "3": {
+              "win": 9.8,
+              "pla": 3.2
+            },
+            "4": {
+              "win": 14.0,
+              "pla": 4.2
+            },
+            "5": {
+              "win": 16.0,
+              "pla": 3.4
+            },
+            "6": {
+              "win": 5.9,
+              "pla": 2.3
+            },
+            "7": {
+              "win": 26.0,
+              "pla": 6.9
+            },
+            "8": {
+              "win": 18.0,
+              "pla": 5.9
+            },
+            "9": {
+              "win": 30.0,
+              "pla": 8.3
+            },
+            "10": {
+              "win": 27.0,
+              "pla": 7.2
+            },
+            "11": {
+              "win": 6.0,
+              "pla": 2.2
+            },
+            "12": {
+              "win": 6.8,
+              "pla": 2.5
+            },
+            "13": {
+              "win": 11.0,
+              "pla": 3.5
+            },
+            "14": {
+              "win": 34.0,
+              "pla": 8.2
+            }
+          },
+          "top4_q_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              13,
+              2,
+              11
+            ],
+            "pairs": {
+              "6-13": 23.0,
+              "6-2": 23.0,
+              "6-11": 14.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:34.504+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 11.0,
+              "pla": 4.6
+            },
+            "2": {
+              "win": 8.7,
+              "pla": 3.4
+            },
+            "3": {
+              "win": 7.2,
+              "pla": 2.6
+            },
+            "4": {
+              "win": 15.0,
+              "pla": 4.9
+            },
+            "5": {
+              "win": 16.0,
+              "pla": 4.2
+            },
+            "6": {
+              "win": 5.3,
+              "pla": 1.7
+            },
+            "7": {
+              "win": 29.0,
+              "pla": 8.4
+            },
+            "8": {
+              "win": 19.0,
+              "pla": 6.3
+            },
+            "9": {
+              "win": 33.0,
+              "pla": 8.7
+            },
+            "10": {
+              "win": 30.0,
+              "pla": 7.9
+            },
+            "11": {
+              "win": 5.9,
+              "pla": 2.3
+            },
+            "12": {
+              "win": 7.3,
+              "pla": 2.6
+            },
+            "13": {
+              "win": 12.0,
+              "pla": 3.4
+            },
+            "14": {
+              "win": 40.0,
+              "pla": 9.9
+            }
+          },
+          "top4_q_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              13,
+              2,
+              11
+            ],
+            "pairs": {
+              "6-13": 23.0,
+              "6-2": 22.0,
+              "6-11": 12.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              13,
+              2,
+              11
+            ],
+            "pairs": {
+              "6-13": 7.3,
+              "6-2": 8.8,
+              "6-11": 5.1
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:11:16.127+08:00",
+          "sell_status": "STOP_SELL",
+          "runners": {
+            "1": {
+              "win": 19.0,
+              "pla": 5.5
+            },
+            "2": {
+              "win": 13.0,
+              "pla": 3.9
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 4.1
+            },
+            "4": {
+              "win": 16.0,
+              "pla": 4.5
+            },
+            "5": {
+              "win": 12.0,
+              "pla": 3.9
+            },
+            "6": {
+              "win": 3.2,
+              "pla": 1.5
+            },
+            "7": {
+              "win": 21.0,
+              "pla": 5.9
+            },
+            "8": {
+              "win": 27.0,
+              "pla": 6.4
+            },
+            "9": {
+              "win": 19.0,
+              "pla": 5.4
+            },
+            "10": {
+              "win": 42.0,
+              "pla": 11.0
+            },
+            "11": {
+              "win": 4.9,
+              "pla": 1.9
+            },
+            "12": {
+              "win": 8.9,
+              "pla": 2.6
+            },
+            "13": {
+              "win": 15.0,
+              "pla": 3.9
+            },
+            "14": {
+              "win": 56.0,
+              "pla": 14.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              13,
+              2,
+              11
+            ],
+            "pairs": {
+              "6-13": 34.0,
+              "6-2": 27.0,
+              "6-11": 8.6
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              13,
+              2,
+              11
+            ],
+            "pairs": {
+              "6-13": 11.0,
+              "6-2": 9.3,
+              "6-11": 3.9
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T13:11:16.127+08:00",
+          "sell_status": "STOP_SELL",
+          "runners": {
+            "1": {
+              "win": 19.0,
+              "pla": 5.5
+            },
+            "2": {
+              "win": 13.0,
+              "pla": 3.9
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 4.1
+            },
+            "4": {
+              "win": 16.0,
+              "pla": 4.5
+            },
+            "5": {
+              "win": 12.0,
+              "pla": 3.9
+            },
+            "6": {
+              "win": 3.2,
+              "pla": 1.5
+            },
+            "7": {
+              "win": 21.0,
+              "pla": 5.9
+            },
+            "8": {
+              "win": 27.0,
+              "pla": 6.4
+            },
+            "9": {
+              "win": 19.0,
+              "pla": 5.4
+            },
+            "10": {
+              "win": 42.0,
+              "pla": 11.0
+            },
+            "11": {
+              "win": 4.9,
+              "pla": 1.9
+            },
+            "12": {
+              "win": 8.9,
+              "pla": 2.6
+            },
+            "13": {
+              "win": 15.0,
+              "pla": 3.9
+            },
+            "14": {
+              "win": 56.0,
+              "pla": 14.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              13,
+              2,
+              11
+            ],
+            "pairs": {
+              "6-13": 34.0,
+              "6-2": 27.0,
+              "6-11": 8.6
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 6,
+            "top4": [
+              6,
+              13,
+              2,
+              11
+            ],
+            "pairs": {
+              "6-13": 11.0,
+              "6-2": 9.3,
+              "6-11": 3.9
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "家傳之寶",
+          "win_odds": 19.0,
+          "place_odds": 5.5,
+          "win_drop_vs_0300_pct": 104.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "光輝歲月",
+          "win_odds": 13.0,
+          "place_odds": 3.9,
+          "win_drop_vs_0300_pct": 56.6,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "我最好",
+          "win_odds": 12.0,
+          "place_odds": 4.1,
+          "win_drop_vs_0300_pct": 22.4,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "大輝煌",
+          "win_odds": 16.0,
+          "place_odds": 4.5,
+          "win_drop_vs_0300_pct": 14.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "連連好運",
+          "win_odds": 12.0,
+          "place_odds": 3.9,
+          "win_drop_vs_0300_pct": -25.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "東方魅影",
+          "win_odds": 3.2,
+          "place_odds": 1.5,
+          "win_drop_vs_0300_pct": -45.8,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "光明傳承",
+          "win_odds": 21.0,
+          "place_odds": 5.9,
+          "win_drop_vs_0300_pct": -19.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "海洋帝君",
+          "win_odds": 27.0,
+          "place_odds": 6.4,
+          "win_drop_vs_0300_pct": 50.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "悠悠乾坤",
+          "win_odds": 19.0,
+          "place_odds": 5.4,
+          "win_drop_vs_0300_pct": -36.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "巴閉佬",
+          "win_odds": 42.0,
+          "place_odds": 11.0,
+          "win_drop_vs_0300_pct": 55.6,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "知恩圖報",
+          "win_odds": 4.9,
+          "place_odds": 1.9,
+          "win_drop_vs_0300_pct": -18.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "怪獸叉燒",
+          "win_odds": 8.9,
+          "place_odds": 2.6,
+          "win_drop_vs_0300_pct": 30.9,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "上市魅力",
+          "win_odds": 15.0,
+          "place_odds": 3.9,
+          "win_drop_vs_0300_pct": 36.4,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "快樂之友",
+          "win_odds": 56.0,
+          "place_odds": 14.0,
+          "win_drop_vs_0300_pct": 64.7,
+          "win_drop_vs_t15_pct": null
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 6,
+        "top4": [
+          6,
+          13,
+          2,
+          11
+        ],
+        "pairs": {
+          "6-13": 34.0,
+          "6-2": 27.0,
+          "6-11": 8.6
+        }
+      },
+      "last_sell_status": "STOP_SELL",
+      "top4_qp_odds": {
+        "banker": 6,
+        "top4": [
+          6,
+          13,
+          2,
+          11
+        ],
+        "pairs": {
+          "6-13": 11.0,
+          "6-2": 9.3,
+          "6-11": 3.9
+        }
+      }
+    },
+    "3": {
+      "post_time": "13:30",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:12+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:19.365+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 9.7,
+              "pla": 2.7
+            },
+            "2": {
+              "win": 1.5,
+              "pla": 1.0
+            },
+            "3": {
+              "win": 7.3,
+              "pla": 1.6
+            },
+            "4": {
+              "win": 10.0,
+              "pla": 2.5
+            },
+            "5": {
+              "win": 18.0,
+              "pla": 3.1
+            },
+            "6": {
+              "win": 44.0,
+              "pla": 9.2
+            },
+            "7": {
+              "win": 21.0,
+              "pla": 4.2
+            },
+            "8": {
+              "win": 10.0,
+              "pla": 2.1
+            }
+          },
+          "top4_q_odds": {
+            "banker": 7,
+            "top4": [
+              7,
+              2,
+              5,
+              6
+            ],
+            "pairs": {
+              "7-2": 23.0,
+              "7-5": 133.0,
+              "7-6": 117.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:43.507+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 11.0,
+              "pla": 2.5
+            },
+            "2": {
+              "win": 1.4,
+              "pla": 1.0
+            },
+            "3": {
+              "win": 6.6,
+              "pla": 1.6
+            },
+            "4": {
+              "win": 10.0,
+              "pla": 2.5
+            },
+            "5": {
+              "win": 22.0,
+              "pla": 3.9
+            },
+            "6": {
+              "win": 50.0,
+              "pla": 8.5
+            },
+            "7": {
+              "win": 26.0,
+              "pla": 4.5
+            },
+            "8": {
+              "win": 10.0,
+              "pla": 2.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 7,
+            "top4": [
+              7,
+              2,
+              5,
+              6
+            ],
+            "pairs": {
+              "7-2": 25.0,
+              "7-5": 162.0,
+              "7-6": 145.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 7,
+            "top4": [
+              7,
+              2,
+              5,
+              6
+            ],
+            "pairs": {
+              "7-2": 8.3,
+              "7-5": 32.0,
+              "7-6": 34.0
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:39:10.717+08:00",
+          "sell_status": "STOP_SELL",
+          "runners": {
+            "1": {
+              "win": 14.0,
+              "pla": 3.1
+            },
+            "2": {
+              "win": 1.6,
+              "pla": 1.0
+            },
+            "3": {
+              "win": 7.6,
+              "pla": 1.7
+            },
+            "4": {
+              "win": 13.0,
+              "pla": 2.8
+            },
+            "5": {
+              "win": 22.0,
+              "pla": 3.9
+            },
+            "6": {
+              "win": 22.0,
+              "pla": 3.5
+            },
+            "7": {
+              "win": 24.0,
+              "pla": 4.1
+            },
+            "8": {
+              "win": 4.8,
+              "pla": 1.5
+            }
+          },
+          "top4_q_odds": {
+            "banker": 7,
+            "top4": [
+              7,
+              2,
+              5,
+              6
+            ],
+            "pairs": {
+              "7-2": 15.0,
+              "7-5": 161.0,
+              "7-6": 158.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 7,
+            "top4": [
+              7,
+              2,
+              5,
+              6
+            ],
+            "pairs": {
+              "7-2": 5.4,
+              "7-5": 31.0,
+              "7-6": 30.0
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T13:39:10.717+08:00",
+          "sell_status": "STOP_SELL",
+          "runners": {
+            "1": {
+              "win": 14.0,
+              "pla": 3.1
+            },
+            "2": {
+              "win": 1.6,
+              "pla": 1.0
+            },
+            "3": {
+              "win": 7.6,
+              "pla": 1.7
+            },
+            "4": {
+              "win": 13.0,
+              "pla": 2.8
+            },
+            "5": {
+              "win": 22.0,
+              "pla": 3.9
+            },
+            "6": {
+              "win": 22.0,
+              "pla": 3.5
+            },
+            "7": {
+              "win": 24.0,
+              "pla": 4.1
+            },
+            "8": {
+              "win": 4.8,
+              "pla": 1.5
+            }
+          },
+          "top4_q_odds": {
+            "banker": 7,
+            "top4": [
+              7,
+              2,
+              5,
+              6
+            ],
+            "pairs": {
+              "7-2": 15.0,
+              "7-5": 161.0,
+              "7-6": 158.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 7,
+            "top4": [
+              7,
+              2,
+              5,
+              6
+            ],
+            "pairs": {
+              "7-2": 5.4,
+              "7-5": 31.0,
+              "7-6": 30.0
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "安騁",
+          "win_odds": 14.0,
+          "place_odds": 3.1,
+          "win_drop_vs_0300_pct": 44.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "紫荊傳令",
+          "win_odds": 1.6,
+          "place_odds": 1.0,
+          "win_drop_vs_0300_pct": 6.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "勇謀神駒",
+          "win_odds": 7.6,
+          "place_odds": 1.7,
+          "win_drop_vs_0300_pct": 4.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "奔放",
+          "win_odds": 13.0,
+          "place_odds": 2.8,
+          "win_drop_vs_0300_pct": 30.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "非惟僥倖",
+          "win_odds": 22.0,
+          "place_odds": 3.9,
+          "win_drop_vs_0300_pct": 22.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "勇霸神駒",
+          "win_odds": 22.0,
+          "place_odds": 3.5,
+          "win_drop_vs_0300_pct": -50.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "川河靈駒",
+          "win_odds": 24.0,
+          "place_odds": 4.1,
+          "win_drop_vs_0300_pct": 14.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "昭易搵",
+          "win_odds": 4.8,
+          "place_odds": 1.5,
+          "win_drop_vs_0300_pct": -52.0,
+          "win_drop_vs_t15_pct": null
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 7,
+        "top4": [
+          7,
+          2,
+          5,
+          6
+        ],
+        "pairs": {
+          "7-2": 15.0,
+          "7-5": 161.0,
+          "7-6": 158.0
+        }
+      },
+      "last_sell_status": "STOP_SELL",
+      "top4_qp_odds": {
+        "banker": 7,
+        "top4": [
+          7,
+          2,
+          5,
+          6
+        ],
+        "pairs": {
+          "7-2": 5.4,
+          "7-5": 31.0,
+          "7-6": 30.0
+        }
+      }
+    },
+    "4": {
+      "post_time": "14:00",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:13+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:06.928+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 3.8,
+              "pla": 1.6
+            },
+            "2": {
+              "win": 13.0,
+              "pla": 3.9
+            },
+            "3": {
+              "win": 10.0,
+              "pla": 3.1
+            },
+            "4": {
+              "win": 6.5,
+              "pla": 2.7
+            },
+            "5": {
+              "win": 59.0,
+              "pla": 13.0
+            },
+            "6": {
+              "win": 12.0,
+              "pla": 3.9
+            },
+            "7": {
+              "win": 16.0,
+              "pla": 5.9
+            },
+            "8": {
+              "win": 16.0,
+              "pla": 4.6
+            },
+            "9": {
+              "win": 49.0,
+              "pla": 11.0
+            },
+            "10": {
+              "win": 8.5,
+              "pla": 2.6
+            },
+            "11": {
+              "win": 71.0,
+              "pla": 15.0
+            },
+            "12": {
+              "win": 12.0,
+              "pla": 3.5
+            },
+            "13": {
+              "win": 6.1,
+              "pla": 2.0
+            },
+            "14": {
+              "win": 72.0,
+              "pla": 14.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              3,
+              2,
+              13
+            ],
+            "pairs": {
+              "1-3": 21.0,
+              "1-2": 14.0,
+              "1-13": 12.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:32.064+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 4.0,
+              "pla": 1.5
+            },
+            "2": {
+              "win": 12.0,
+              "pla": 4.0
+            },
+            "3": {
+              "win": 10.0,
+              "pla": 3.4
+            },
+            "4": {
+              "win": 6.4,
+              "pla": 2.3
+            },
+            "5": {
+              "win": 68.0,
+              "pla": 16.0
+            },
+            "6": {
+              "win": 13.0,
+              "pla": 4.2
+            },
+            "7": {
+              "win": 15.0,
+              "pla": 4.8
+            },
+            "8": {
+              "win": 18.0,
+              "pla": 5.2
+            },
+            "9": {
+              "win": 48.0,
+              "pla": 9.9
+            },
+            "10": {
+              "win": 8.8,
+              "pla": 3.0
+            },
+            "11": {
+              "win": 68.0,
+              "pla": 15.0
+            },
+            "12": {
+              "win": 10.0,
+              "pla": 3.5
+            },
+            "13": {
+              "win": 6.0,
+              "pla": 2.2
+            },
+            "14": {
+              "win": 74.0,
+              "pla": 15.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              3,
+              2,
+              13
+            ],
+            "pairs": {
+              "1-3": 21.0,
+              "1-2": 15.0,
+              "1-13": 10.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              3,
+              2,
+              13
+            ],
+            "pairs": {
+              "1-3": 7.8,
+              "1-2": 6.6,
+              "1-13": 4.4
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:48:13.114+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 3.8,
+              "pla": 1.9
+            },
+            "2": {
+              "win": 14.0,
+              "pla": 2.1
+            },
+            "3": {
+              "win": 9.4,
+              "pla": 3.1
+            },
+            "4": {
+              "win": 7.2,
+              "pla": 3.0
+            },
+            "5": {
+              "win": 91.0,
+              "pla": 26.0
+            },
+            "6": {
+              "win": 14.0,
+              "pla": 6.1
+            },
+            "7": {
+              "win": 11.0,
+              "pla": 4.1
+            },
+            "8": {
+              "win": 22.0,
+              "pla": 6.9
+            },
+            "9": {
+              "win": 51.0,
+              "pla": 15.0
+            },
+            "10": {
+              "win": 9.7,
+              "pla": 3.6
+            },
+            "11": {
+              "win": 101.0,
+              "pla": 26.0
+            },
+            "12": {
+              "win": 9.5,
+              "pla": 1.9
+            },
+            "13": {
+              "win": 5.9,
+              "pla": 2.2
+            },
+            "14": {
+              "win": 64.0,
+              "pla": 14.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              3,
+              2,
+              13
+            ],
+            "pairs": {
+              "1-3": 21.0,
+              "1-2": 16.0,
+              "1-13": 10.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              3,
+              2,
+              13
+            ],
+            "pairs": {
+              "1-3": 8.5,
+              "1-2": 7.4,
+              "1-13": 4.1
+            }
+          }
+        },
+        "R3_payout": {
+          "captured_at": "2026-12-26T13:47:27+08:00",
+          "hkjc_updated_at": "2026-12-26T13:47:01.120+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 3.9,
+              "pla": 2.0
+            },
+            "2": {
+              "win": 14.0,
+              "pla": 2.1
+            },
+            "3": {
+              "win": 9.4,
+              "pla": 3.2
+            },
+            "4": {
+              "win": 7.1,
+              "pla": 3.0
+            },
+            "5": {
+              "win": 93.0,
+              "pla": 26.0
+            },
+            "6": {
+              "win": 14.0,
+              "pla": 6.1
+            },
+            "7": {
+              "win": 11.0,
+              "pla": 4.1
+            },
+            "8": {
+              "win": 22.0,
+              "pla": 6.9
+            },
+            "9": {
+              "win": 52.0,
+              "pla": 15.0
+            },
+            "10": {
+              "win": 9.7,
+              "pla": 3.6
+            },
+            "11": {
+              "win": 103.0,
+              "pla": 27.0
+            },
+            "12": {
+              "win": 9.4,
+              "pla": 1.8
+            },
+            "13": {
+              "win": 5.8,
+              "pla": 2.2
+            },
+            "14": {
+              "win": 64.0,
+              "pla": 14.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              3,
+              2,
+              13
+            ],
+            "pairs": {
+              "1-3": 20.0,
+              "1-2": 16.0,
+              "1-13": 10.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              3,
+              2,
+              13
+            ],
+            "pairs": {
+              "1-3": 8.5,
+              "1-2": 7.3,
+              "1-13": 4.6
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T14:08:21.667+08:00",
+          "sell_status": "STOP_SELL",
+          "runners": {
+            "1": {
+              "win": 3.8,
+              "pla": 1.6
+            },
+            "2": {
+              "win": 9.0,
+              "pla": 3.1
+            },
+            "3": {
+              "win": 10.0,
+              "pla": 3.3
+            },
+            "4": {
+              "win": 4.8,
+              "pla": 1.8
+            },
+            "5": {
+              "win": 151.0,
+              "pla": 38.0
+            },
+            "6": {
+              "win": 15.0,
+              "pla": 4.4
+            },
+            "7": {
+              "win": 12.0,
+              "pla": 3.5
+            },
+            "8": {
+              "win": 42.0,
+              "pla": 11.0
+            },
+            "9": {
+              "win": 31.0,
+              "pla": 7.4
+            },
+            "10": {
+              "win": 15.0,
+              "pla": 4.2
+            },
+            "11": {
+              "win": 167.0,
+              "pla": 39.0
+            },
+            "12": {
+              "win": 14.0,
+              "pla": 3.9
+            },
+            "13": {
+              "win": 5.5,
+              "pla": 1.8
+            },
+            "14": {
+              "win": 118.0,
+              "pla": 25.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              3,
+              2,
+              13
+            ],
+            "pairs": {
+              "1-3": 22.0,
+              "1-2": 20.0,
+              "1-13": 11.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              3,
+              2,
+              13
+            ],
+            "pairs": {
+              "1-3": 8.2,
+              "1-2": 7.2,
+              "1-13": 4.5
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "超加加",
+          "win_odds": 3.8,
+          "place_odds": 1.6,
+          "win_drop_vs_0300_pct": 0.0,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "深心星",
+          "win_odds": 9.0,
+          "place_odds": 3.1,
+          "win_drop_vs_0300_pct": -30.8,
+          "win_drop_vs_t15_pct": -35.7
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "光年程祥",
+          "win_odds": 10.0,
+          "place_odds": 3.3,
+          "win_drop_vs_0300_pct": 0.0,
+          "win_drop_vs_t15_pct": 6.4
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "喜豐年",
+          "win_odds": 4.8,
+          "place_odds": 1.8,
+          "win_drop_vs_0300_pct": -26.2,
+          "win_drop_vs_t15_pct": -33.3
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "豐勝多彩",
+          "win_odds": 151.0,
+          "place_odds": 38.0,
+          "win_drop_vs_0300_pct": 155.9,
+          "win_drop_vs_t15_pct": 65.9
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "金玉良言",
+          "win_odds": 15.0,
+          "place_odds": 4.4,
+          "win_drop_vs_0300_pct": 25.0,
+          "win_drop_vs_t15_pct": 7.1
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "喜駿昇星",
+          "win_odds": 12.0,
+          "place_odds": 3.5,
+          "win_drop_vs_0300_pct": -25.0,
+          "win_drop_vs_t15_pct": 9.1
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "風繼續吹",
+          "win_odds": 42.0,
+          "place_odds": 11.0,
+          "win_drop_vs_0300_pct": 162.5,
+          "win_drop_vs_t15_pct": 90.9
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "睿智多寶",
+          "win_odds": 31.0,
+          "place_odds": 7.4,
+          "win_drop_vs_0300_pct": -36.7,
+          "win_drop_vs_t15_pct": -39.2
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "加州星馳",
+          "win_odds": 15.0,
+          "place_odds": 4.2,
+          "win_drop_vs_0300_pct": 76.5,
+          "win_drop_vs_t15_pct": 54.6
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "好運多彩",
+          "win_odds": 167.0,
+          "place_odds": 39.0,
+          "win_drop_vs_0300_pct": 135.2,
+          "win_drop_vs_t15_pct": 65.3
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "孤風潛影",
+          "win_odds": 14.0,
+          "place_odds": 3.9,
+          "win_drop_vs_0300_pct": 16.7,
+          "win_drop_vs_t15_pct": 47.4
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "林寶精神",
+          "win_odds": 5.5,
+          "place_odds": 1.8,
+          "win_drop_vs_0300_pct": -9.8,
+          "win_drop_vs_t15_pct": -6.8
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "銀騎士",
+          "win_odds": 118.0,
+          "place_odds": 25.0,
+          "win_drop_vs_0300_pct": 63.9,
+          "win_drop_vs_t15_pct": 84.4
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 1,
+        "top4": [
+          1,
+          3,
+          2,
+          13
+        ],
+        "pairs": {
+          "1-3": 22.0,
+          "1-2": 20.0,
+          "1-13": 11.0
+        }
+      },
+      "last_sell_status": "STOP_SELL",
+      "top4_qp_odds": {
+        "banker": 1,
+        "top4": [
+          1,
+          3,
+          2,
+          13
+        ],
+        "pairs": {
+          "1-3": 8.2,
+          "1-2": 7.2,
+          "1-13": 4.5
+        }
+      }
+    },
+    "5": {
+      "post_time": "14:30",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:13+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:53.934+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.4,
+              "pla": 1.7
+            },
+            "2": {
+              "win": 5.7,
+              "pla": 1.7
+            },
+            "3": {
+              "win": 11.0,
+              "pla": 4.4
+            },
+            "4": {
+              "win": 6.5,
+              "pla": 2.3
+            },
+            "5": {
+              "win": 6.4,
+              "pla": 2.7
+            },
+            "6": {
+              "win": 15.0,
+              "pla": 4.6
+            },
+            "7": {
+              "win": 71.0,
+              "pla": 18.0
+            },
+            "8": {
+              "win": 84.0,
+              "pla": 21.0
+            },
+            "9": {
+              "win": 7.2,
+              "pla": 2.7
+            },
+            "10": {
+              "win": 36.0,
+              "pla": 12.0
+            },
+            "11": {
+              "win": 59.0,
+              "pla": 13.0
+            },
+            "12": {
+              "win": 11.0,
+              "pla": 3.0
+            },
+            "13": {
+              "win": 53.0,
+              "pla": 12.0
+            },
+            "14": {
+              "win": 12.0,
+              "pla": 4.4
+            }
+          },
+          "top4_q_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 28.0,
+              "14-4": 82.0,
+              "14-3": 120.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:44.881+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.2,
+              "pla": 1.9
+            },
+            "2": {
+              "win": 5.6,
+              "pla": 1.8
+            },
+            "3": {
+              "win": 10.0,
+              "pla": 3.9
+            },
+            "4": {
+              "win": 6.6,
+              "pla": 2.4
+            },
+            "5": {
+              "win": 7.0,
+              "pla": 2.4
+            },
+            "6": {
+              "win": 19.0,
+              "pla": 6.1
+            },
+            "7": {
+              "win": 86.0,
+              "pla": 22.0
+            },
+            "8": {
+              "win": 95.0,
+              "pla": 21.0
+            },
+            "9": {
+              "win": 7.1,
+              "pla": 2.4
+            },
+            "10": {
+              "win": 37.0,
+              "pla": 10.0
+            },
+            "11": {
+              "win": 66.0,
+              "pla": 13.0
+            },
+            "12": {
+              "win": 10.0,
+              "pla": 3.3
+            },
+            "13": {
+              "win": 58.0,
+              "pla": 12.0
+            },
+            "14": {
+              "win": 11.0,
+              "pla": 3.4
+            }
+          },
+          "top4_q_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 26.0,
+              "14-4": 74.0,
+              "14-3": 103.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 8.2,
+              "14-4": 20.0,
+              "14-3": 28.0
+            }
+          }
+        },
+        "R3_payout": {
+          "captured_at": "2026-12-26T13:47:27+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:44.864+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.1,
+              "pla": 1.8
+            },
+            "2": {
+              "win": 5.3,
+              "pla": 1.8
+            },
+            "3": {
+              "win": 11.0,
+              "pla": 4.1
+            },
+            "4": {
+              "win": 6.5,
+              "pla": 2.4
+            },
+            "5": {
+              "win": 7.6,
+              "pla": 2.7
+            },
+            "6": {
+              "win": 20.0,
+              "pla": 5.3
+            },
+            "7": {
+              "win": 101.0,
+              "pla": 23.0
+            },
+            "8": {
+              "win": 107.0,
+              "pla": 23.0
+            },
+            "9": {
+              "win": 7.3,
+              "pla": 2.7
+            },
+            "10": {
+              "win": 40.0,
+              "pla": 10.0
+            },
+            "11": {
+              "win": 76.0,
+              "pla": 15.0
+            },
+            "12": {
+              "win": 10.0,
+              "pla": 3.2
+            },
+            "13": {
+              "win": 62.0,
+              "pla": 12.0
+            },
+            "14": {
+              "win": 10.0,
+              "pla": 3.2
+            }
+          },
+          "top4_q_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 24.0,
+              "14-4": 61.0,
+              "14-3": 97.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 7.8,
+              "14-4": 17.0,
+              "14-3": 25.0
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:44.864+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.1,
+              "pla": 1.8
+            },
+            "2": {
+              "win": 5.3,
+              "pla": 1.8
+            },
+            "3": {
+              "win": 11.0,
+              "pla": 4.1
+            },
+            "4": {
+              "win": 6.5,
+              "pla": 2.4
+            },
+            "5": {
+              "win": 7.6,
+              "pla": 2.7
+            },
+            "6": {
+              "win": 20.0,
+              "pla": 5.3
+            },
+            "7": {
+              "win": 101.0,
+              "pla": 23.0
+            },
+            "8": {
+              "win": 107.0,
+              "pla": 23.0
+            },
+            "9": {
+              "win": 7.3,
+              "pla": 2.7
+            },
+            "10": {
+              "win": 40.0,
+              "pla": 10.0
+            },
+            "11": {
+              "win": 76.0,
+              "pla": 15.0
+            },
+            "12": {
+              "win": 10.0,
+              "pla": 3.2
+            },
+            "13": {
+              "win": 62.0,
+              "pla": 12.0
+            },
+            "14": {
+              "win": 10.0,
+              "pla": 3.2
+            }
+          },
+          "top4_q_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 24.0,
+              "14-4": 61.0,
+              "14-3": 97.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 7.8,
+              "14-4": 17.0,
+              "14-3": 25.0
+            }
+          }
+        },
+        "R4_payout": {
+          "captured_at": "2026-12-26T14:08:35+08:00",
+          "hkjc_updated_at": "2026-12-26T14:08:25+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 6.5,
+              "pla": 1.9
+            },
+            "2": {
+              "win": 4.6,
+              "pla": 1.9
+            },
+            "3": {
+              "win": 15.0,
+              "pla": 4.8
+            },
+            "4": {
+              "win": 5.6,
+              "pla": 2.3
+            },
+            "5": {
+              "win": 10.0,
+              "pla": 2.9
+            },
+            "6": {
+              "win": 26.0,
+              "pla": 6.8
+            },
+            "7": {
+              "win": 155.0,
+              "pla": 30.0
+            },
+            "8": {
+              "win": 176.0,
+              "pla": 33.0
+            },
+            "9": {
+              "win": 7.4,
+              "pla": 2.4
+            },
+            "10": {
+              "win": 61.0,
+              "pla": 13.0
+            },
+            "11": {
+              "win": 130.0,
+              "pla": 22.0
+            },
+            "12": {
+              "win": 9.2,
+              "pla": 2.7
+            },
+            "13": {
+              "win": 107.0,
+              "pla": 20.0
+            },
+            "14": {
+              "win": 5.6,
+              "pla": 2.3
+            }
+          },
+          "top4_q_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 19.0,
+              "14-4": 36.0,
+              "14-3": 109.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 6.4,
+              "14-4": 9.0,
+              "14-3": 21.0
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T14:19:13.075+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 6.0,
+              "pla": 2.1
+            },
+            "2": {
+              "win": 4.7,
+              "pla": 2.1
+            },
+            "3": {
+              "win": 14.0,
+              "pla": 4.9
+            },
+            "4": {
+              "win": 6.1,
+              "pla": 2.7
+            },
+            "5": {
+              "win": 9.8,
+              "pla": 2.9
+            },
+            "6": {
+              "win": 24.0,
+              "pla": 6.7
+            },
+            "7": {
+              "win": 117.0,
+              "pla": 23.0
+            },
+            "8": {
+              "win": 140.0,
+              "pla": 28.0
+            },
+            "9": {
+              "win": 7.3,
+              "pla": 2.5
+            },
+            "10": {
+              "win": 54.0,
+              "pla": 12.0
+            },
+            "11": {
+              "win": 109.0,
+              "pla": 20.0
+            },
+            "12": {
+              "win": 9.7,
+              "pla": 1.6
+            },
+            "13": {
+              "win": 91.0,
+              "pla": 17.0
+            },
+            "14": {
+              "win": 6.0,
+              "pla": 2.6
+            }
+          },
+          "top4_q_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 22.0,
+              "14-4": 38.0,
+              "14-3": 76.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 14,
+            "top4": [
+              14,
+              1,
+              4,
+              3
+            ],
+            "pairs": {
+              "14-1": 8.1,
+              "14-4": 7.5,
+              "14-3": 11.0
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "千杯不醉",
+          "win_odds": 6.0,
+          "place_odds": 2.1,
+          "win_drop_vs_0300_pct": 11.1,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "晨曦鳳凰",
+          "win_odds": 4.7,
+          "place_odds": 2.1,
+          "win_drop_vs_0300_pct": -17.5,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "祥勝將鋒",
+          "win_odds": 14.0,
+          "place_odds": 4.9,
+          "win_drop_vs_0300_pct": 27.3,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "錶之萬里",
+          "win_odds": 6.1,
+          "place_odds": 2.7,
+          "win_drop_vs_0300_pct": -6.2,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "時尚風靡",
+          "win_odds": 9.8,
+          "place_odds": 2.9,
+          "win_drop_vs_0300_pct": 53.1,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "但求添運",
+          "win_odds": 24.0,
+          "place_odds": 6.7,
+          "win_drop_vs_0300_pct": 60.0,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "威泰王者",
+          "win_odds": 117.0,
+          "place_odds": 23.0,
+          "win_drop_vs_0300_pct": 64.8,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "浪淘金",
+          "win_odds": 140.0,
+          "place_odds": 28.0,
+          "win_drop_vs_0300_pct": 66.7,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "王者無雙",
+          "win_odds": 7.3,
+          "place_odds": 2.5,
+          "win_drop_vs_0300_pct": 1.4,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "極速寶寶",
+          "win_odds": 54.0,
+          "place_odds": 12.0,
+          "win_drop_vs_0300_pct": 50.0,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "笑看風雲",
+          "win_odds": 109.0,
+          "place_odds": 20.0,
+          "win_drop_vs_0300_pct": 84.7,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "皇龍天將",
+          "win_odds": 9.7,
+          "place_odds": 1.6,
+          "win_drop_vs_0300_pct": -11.8,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "威力飛騰",
+          "win_odds": 91.0,
+          "place_odds": 17.0,
+          "win_drop_vs_0300_pct": 71.7,
+          "win_drop_vs_t15_pct": 0.0
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "神箭",
+          "win_odds": 6.0,
+          "place_odds": 2.6,
+          "win_drop_vs_0300_pct": -50.0,
+          "win_drop_vs_t15_pct": 0.0
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 14,
+        "top4": [
+          14,
+          1,
+          4,
+          3
+        ],
+        "pairs": {
+          "14-1": 22.0,
+          "14-4": 38.0,
+          "14-3": 76.0
+        }
+      },
+      "last_sell_status": "START_SELL",
+      "top4_qp_odds": {
+        "banker": 14,
+        "top4": [
+          14,
+          1,
+          4,
+          3
+        ],
+        "pairs": {
+          "14-1": 8.1,
+          "14-4": 7.5,
+          "14-3": 11.0
+        }
+      }
+    },
+    "6": {
+      "post_time": "15:00",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:13+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:33.472+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 2.8,
+              "pla": 1.3
+            },
+            "2": {
+              "win": 23.0,
+              "pla": 6.4
+            },
+            "3": {
+              "win": 7.7,
+              "pla": 2.3
+            },
+            "4": {
+              "win": 19.0,
+              "pla": 5.6
+            },
+            "5": {
+              "win": 34.0,
+              "pla": 10.0
+            },
+            "6": {
+              "win": 7.7,
+              "pla": 2.8
+            },
+            "7": {
+              "win": 8.1,
+              "pla": 2.9
+            },
+            "8": {
+              "win": 14.0,
+              "pla": 5.1
+            },
+            "9": {
+              "win": 25.0,
+              "pla": 8.1
+            },
+            "10": {
+              "win": 22.0,
+              "pla": 7.2
+            },
+            "11": {
+              "win": 53.0,
+              "pla": 13.0
+            },
+            "12": {
+              "win": 12.0,
+              "pla": 3.7
+            },
+            "13": {
+              "win": 50.0,
+              "pla": 14.0
+            },
+            "14": {
+              "win": 12.0,
+              "pla": 2.1
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 31.0,
+              "1-2": 33.0,
+              "1-6": 7.4
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:29.151+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 2.5,
+              "pla": 1.3
+            },
+            "2": {
+              "win": 24.0,
+              "pla": 5.9
+            },
+            "3": {
+              "win": 9.4,
+              "pla": 3.0
+            },
+            "4": {
+              "win": 18.0,
+              "pla": 4.9
+            },
+            "5": {
+              "win": 31.0,
+              "pla": 7.9
+            },
+            "6": {
+              "win": 7.2,
+              "pla": 2.5
+            },
+            "7": {
+              "win": 8.3,
+              "pla": 2.7
+            },
+            "8": {
+              "win": 18.0,
+              "pla": 5.3
+            },
+            "9": {
+              "win": 31.0,
+              "pla": 8.6
+            },
+            "10": {
+              "win": 23.0,
+              "pla": 5.6
+            },
+            "11": {
+              "win": 60.0,
+              "pla": 12.0
+            },
+            "12": {
+              "win": 15.0,
+              "pla": 4.4
+            },
+            "13": {
+              "win": 48.0,
+              "pla": 10.0
+            },
+            "14": {
+              "win": 11.0,
+              "pla": 2.5
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 26.0,
+              "1-2": 33.0,
+              "1-6": 7.3
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 10.0,
+              "1-2": 12.0,
+              "1-6": 3.2
+            }
+          }
+        },
+        "R3_payout": {
+          "captured_at": "2026-12-26T13:47:27+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:29.153+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 2.5,
+              "pla": 1.4
+            },
+            "2": {
+              "win": 25.0,
+              "pla": 5.9
+            },
+            "3": {
+              "win": 9.5,
+              "pla": 3.0
+            },
+            "4": {
+              "win": 18.0,
+              "pla": 4.9
+            },
+            "5": {
+              "win": 34.0,
+              "pla": 8.5
+            },
+            "6": {
+              "win": 6.8,
+              "pla": 2.2
+            },
+            "7": {
+              "win": 7.7,
+              "pla": 2.5
+            },
+            "8": {
+              "win": 19.0,
+              "pla": 5.1
+            },
+            "9": {
+              "win": 32.0,
+              "pla": 8.3
+            },
+            "10": {
+              "win": 21.0,
+              "pla": 5.1
+            },
+            "11": {
+              "win": 66.0,
+              "pla": 12.0
+            },
+            "12": {
+              "win": 16.0,
+              "pla": 4.3
+            },
+            "13": {
+              "win": 53.0,
+              "pla": 10.0
+            },
+            "14": {
+              "win": 10.0,
+              "pla": 2.6
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 27.0,
+              "1-2": 35.0,
+              "1-6": 7.5
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 10.0,
+              "1-2": 13.0,
+              "1-6": 3.1
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:29.153+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 2.5,
+              "pla": 1.4
+            },
+            "2": {
+              "win": 25.0,
+              "pla": 5.9
+            },
+            "3": {
+              "win": 9.5,
+              "pla": 3.0
+            },
+            "4": {
+              "win": 18.0,
+              "pla": 4.9
+            },
+            "5": {
+              "win": 34.0,
+              "pla": 8.5
+            },
+            "6": {
+              "win": 6.8,
+              "pla": 2.2
+            },
+            "7": {
+              "win": 7.7,
+              "pla": 2.5
+            },
+            "8": {
+              "win": 19.0,
+              "pla": 5.1
+            },
+            "9": {
+              "win": 32.0,
+              "pla": 8.3
+            },
+            "10": {
+              "win": 21.0,
+              "pla": 5.1
+            },
+            "11": {
+              "win": 66.0,
+              "pla": 12.0
+            },
+            "12": {
+              "win": 16.0,
+              "pla": 4.3
+            },
+            "13": {
+              "win": 53.0,
+              "pla": 10.0
+            },
+            "14": {
+              "win": 10.0,
+              "pla": 2.6
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 27.0,
+              "1-2": 35.0,
+              "1-6": 7.5
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 10.0,
+              "1-2": 13.0,
+              "1-6": 3.1
+            }
+          }
+        },
+        "R4_payout": {
+          "captured_at": "2026-12-26T14:08:35+08:00",
+          "hkjc_updated_at": "2026-12-26T14:05:29.154+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 2.5,
+              "pla": 1.4
+            },
+            "2": {
+              "win": 26.0,
+              "pla": 6.0
+            },
+            "3": {
+              "win": 9.4,
+              "pla": 3.0
+            },
+            "4": {
+              "win": 18.0,
+              "pla": 4.9
+            },
+            "5": {
+              "win": 35.0,
+              "pla": 8.5
+            },
+            "6": {
+              "win": 6.7,
+              "pla": 2.3
+            },
+            "7": {
+              "win": 7.6,
+              "pla": 2.5
+            },
+            "8": {
+              "win": 20.0,
+              "pla": 4.9
+            },
+            "9": {
+              "win": 33.0,
+              "pla": 8.5
+            },
+            "10": {
+              "win": 21.0,
+              "pla": 5.1
+            },
+            "11": {
+              "win": 68.0,
+              "pla": 12.0
+            },
+            "12": {
+              "win": 16.0,
+              "pla": 4.1
+            },
+            "13": {
+              "win": 55.0,
+              "pla": 10.0
+            },
+            "14": {
+              "win": 10.0,
+              "pla": 2.6
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 27.0,
+              "1-2": 36.0,
+              "1-6": 7.6
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 11.0,
+              "1-2": 13.0,
+              "1-6": 3.1
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T14:15:29.175+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 2.5,
+              "pla": 1.5
+            },
+            "2": {
+              "win": 26.0,
+              "pla": 6.2
+            },
+            "3": {
+              "win": 9.5,
+              "pla": 2.9
+            },
+            "4": {
+              "win": 19.0,
+              "pla": 5.1
+            },
+            "5": {
+              "win": 36.0,
+              "pla": 8.8
+            },
+            "6": {
+              "win": 6.7,
+              "pla": 2.3
+            },
+            "7": {
+              "win": 7.2,
+              "pla": 2.4
+            },
+            "8": {
+              "win": 20.0,
+              "pla": 4.9
+            },
+            "9": {
+              "win": 33.0,
+              "pla": 8.7
+            },
+            "10": {
+              "win": 22.0,
+              "pla": 5.3
+            },
+            "11": {
+              "win": 70.0,
+              "pla": 13.0
+            },
+            "12": {
+              "win": 16.0,
+              "pla": 4.2
+            },
+            "13": {
+              "win": 57.0,
+              "pla": 11.0
+            },
+            "14": {
+              "win": 10.0,
+              "pla": 2.4
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 28.0,
+              "1-2": 36.0,
+              "1-6": 7.6
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 11.0,
+              "1-2": 13.0,
+              "1-6": 3.1
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "八玲瓏",
+          "win_odds": 2.5,
+          "place_odds": 1.5,
+          "win_drop_vs_0300_pct": -10.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "星火燎原",
+          "win_odds": 26.0,
+          "place_odds": 6.2,
+          "win_drop_vs_0300_pct": 13.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "砂漿麒星",
+          "win_odds": 9.5,
+          "place_odds": 2.9,
+          "win_drop_vs_0300_pct": 23.4,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "領駿輝煌",
+          "win_odds": 19.0,
+          "place_odds": 5.1,
+          "win_drop_vs_0300_pct": 0.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "電子歡騰",
+          "win_odds": 36.0,
+          "place_odds": 8.8,
+          "win_drop_vs_0300_pct": 5.9,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "非凡節拍",
+          "win_odds": 6.7,
+          "place_odds": 2.3,
+          "win_drop_vs_0300_pct": -13.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "太康銘耀",
+          "win_odds": 7.2,
+          "place_odds": 2.4,
+          "win_drop_vs_0300_pct": -11.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "焰風雲",
+          "win_odds": 20.0,
+          "place_odds": 4.9,
+          "win_drop_vs_0300_pct": 42.9,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "維德天下",
+          "win_odds": 33.0,
+          "place_odds": 8.7,
+          "win_drop_vs_0300_pct": 32.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "溫暖旋風",
+          "win_odds": 22.0,
+          "place_odds": 5.3,
+          "win_drop_vs_0300_pct": 0.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "時時歡笑",
+          "win_odds": 70.0,
+          "place_odds": 13.0,
+          "win_drop_vs_0300_pct": 32.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "鋁主角",
+          "win_odds": 16.0,
+          "place_odds": 4.2,
+          "win_drop_vs_0300_pct": 33.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "布丁快跑",
+          "win_odds": 57.0,
+          "place_odds": 11.0,
+          "win_drop_vs_0300_pct": 14.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "小魔怪",
+          "win_odds": 10.0,
+          "place_odds": 2.4,
+          "win_drop_vs_0300_pct": -16.7,
+          "win_drop_vs_t15_pct": null
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 1,
+        "top4": [
+          1,
+          8,
+          2,
+          6
+        ],
+        "pairs": {
+          "1-8": 28.0,
+          "1-2": 36.0,
+          "1-6": 7.6
+        }
+      },
+      "last_sell_status": "START_SELL",
+      "top4_qp_odds": {
+        "banker": 1,
+        "top4": [
+          1,
+          8,
+          2,
+          6
+        ],
+        "pairs": {
+          "1-8": 11.0,
+          "1-2": 13.0,
+          "1-6": 3.1
+        }
+      }
+    },
+    "7": {
+      "post_time": "15:35",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:13+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:35.404+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 9.8,
+              "pla": 2.7
+            },
+            "2": {
+              "win": 9.3,
+              "pla": 3.0
+            },
+            "3": {
+              "win": 15.0,
+              "pla": 4.9
+            },
+            "4": {
+              "win": 35.0,
+              "pla": 8.9
+            },
+            "5": {
+              "win": 6.8,
+              "pla": 2.1
+            },
+            "6": {
+              "win": 10.0,
+              "pla": 4.0
+            },
+            "7": {
+              "win": 5.0,
+              "pla": 2.5
+            },
+            "8": {
+              "win": 17.0,
+              "pla": 5.0
+            },
+            "9": {
+              "win": 20.0,
+              "pla": 6.1
+            },
+            "10": {
+              "win": 13.0,
+              "pla": 3.7
+            },
+            "11": {
+              "win": 7.8,
+              "pla": 2.8
+            },
+            "12": {
+              "win": 11.0,
+              "pla": 3.4
+            },
+            "13": {
+              "win": 14.0,
+              "pla": 4.1
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 30.0,
+              "2-11": 24.0,
+              "2-10": 49.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:38.689+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 10.0,
+              "pla": 3.1
+            },
+            "2": {
+              "win": 7.8,
+              "pla": 2.9
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 4.1
+            },
+            "4": {
+              "win": 41.0,
+              "pla": 9.5
+            },
+            "5": {
+              "win": 7.7,
+              "pla": 2.9
+            },
+            "6": {
+              "win": 11.0,
+              "pla": 4.5
+            },
+            "7": {
+              "win": 5.2,
+              "pla": 2.4
+            },
+            "8": {
+              "win": 19.0,
+              "pla": 5.6
+            },
+            "9": {
+              "win": 21.0,
+              "pla": 6.2
+            },
+            "10": {
+              "win": 10.0,
+              "pla": 3.2
+            },
+            "11": {
+              "win": 8.6,
+              "pla": 2.3
+            },
+            "12": {
+              "win": 11.0,
+              "pla": 3.3
+            },
+            "13": {
+              "win": 12.0,
+              "pla": 3.7
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 29.0,
+              "2-11": 19.0,
+              "2-10": 49.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 9.3,
+              "2-11": 8.1,
+              "2-10": 16.0
+            }
+          }
+        },
+        "R3_payout": {
+          "captured_at": "2026-12-26T13:47:27+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:38.700+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 10.0,
+              "pla": 3.2
+            },
+            "2": {
+              "win": 7.9,
+              "pla": 2.6
+            },
+            "3": {
+              "win": 11.0,
+              "pla": 4.1
+            },
+            "4": {
+              "win": 42.0,
+              "pla": 9.4
+            },
+            "5": {
+              "win": 7.5,
+              "pla": 3.3
+            },
+            "6": {
+              "win": 12.0,
+              "pla": 4.8
+            },
+            "7": {
+              "win": 5.1,
+              "pla": 2.2
+            },
+            "8": {
+              "win": 20.0,
+              "pla": 5.8
+            },
+            "9": {
+              "win": 17.0,
+              "pla": 5.3
+            },
+            "10": {
+              "win": 11.0,
+              "pla": 3.5
+            },
+            "11": {
+              "win": 8.6,
+              "pla": 2.5
+            },
+            "12": {
+              "win": 11.0,
+              "pla": 3.4
+            },
+            "13": {
+              "win": 12.0,
+              "pla": 3.2
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 28.0,
+              "2-11": 20.0,
+              "2-10": 49.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 9.0,
+              "2-11": 8.1,
+              "2-10": 16.0
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:38.700+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 10.0,
+              "pla": 3.2
+            },
+            "2": {
+              "win": 7.9,
+              "pla": 2.6
+            },
+            "3": {
+              "win": 11.0,
+              "pla": 4.1
+            },
+            "4": {
+              "win": 42.0,
+              "pla": 9.4
+            },
+            "5": {
+              "win": 7.5,
+              "pla": 3.3
+            },
+            "6": {
+              "win": 12.0,
+              "pla": 4.8
+            },
+            "7": {
+              "win": 5.1,
+              "pla": 2.2
+            },
+            "8": {
+              "win": 20.0,
+              "pla": 5.8
+            },
+            "9": {
+              "win": 17.0,
+              "pla": 5.3
+            },
+            "10": {
+              "win": 11.0,
+              "pla": 3.5
+            },
+            "11": {
+              "win": 8.6,
+              "pla": 2.5
+            },
+            "12": {
+              "win": 11.0,
+              "pla": 3.4
+            },
+            "13": {
+              "win": 12.0,
+              "pla": 3.2
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 28.0,
+              "2-11": 20.0,
+              "2-10": 49.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 9.0,
+              "2-11": 8.1,
+              "2-10": 16.0
+            }
+          }
+        },
+        "R4_payout": {
+          "captured_at": "2026-12-26T14:08:35+08:00",
+          "hkjc_updated_at": "2026-12-26T14:05:38.667+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 10.0,
+              "pla": 3.0
+            },
+            "2": {
+              "win": 7.8,
+              "pla": 2.7
+            },
+            "3": {
+              "win": 11.0,
+              "pla": 4.1
+            },
+            "4": {
+              "win": 42.0,
+              "pla": 9.4
+            },
+            "5": {
+              "win": 7.3,
+              "pla": 3.3
+            },
+            "6": {
+              "win": 13.0,
+              "pla": 4.7
+            },
+            "7": {
+              "win": 5.2,
+              "pla": 2.2
+            },
+            "8": {
+              "win": 21.0,
+              "pla": 6.0
+            },
+            "9": {
+              "win": 18.0,
+              "pla": 5.4
+            },
+            "10": {
+              "win": 11.0,
+              "pla": 3.5
+            },
+            "11": {
+              "win": 8.4,
+              "pla": 2.5
+            },
+            "12": {
+              "win": 11.0,
+              "pla": 3.4
+            },
+            "13": {
+              "win": 12.0,
+              "pla": 3.3
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 28.0,
+              "2-11": 20.0,
+              "2-10": 48.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 9.0,
+              "2-11": 7.9,
+              "2-10": 15.0
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T14:15:38.664+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 10.0,
+              "pla": 3.1
+            },
+            "2": {
+              "win": 7.8,
+              "pla": 2.6
+            },
+            "3": {
+              "win": 11.0,
+              "pla": 4.0
+            },
+            "4": {
+              "win": 43.0,
+              "pla": 9.5
+            },
+            "5": {
+              "win": 7.4,
+              "pla": 3.3
+            },
+            "6": {
+              "win": 13.0,
+              "pla": 4.7
+            },
+            "7": {
+              "win": 5.2,
+              "pla": 2.3
+            },
+            "8": {
+              "win": 21.0,
+              "pla": 6.0
+            },
+            "9": {
+              "win": 18.0,
+              "pla": 5.6
+            },
+            "10": {
+              "win": 11.0,
+              "pla": 3.2
+            },
+            "11": {
+              "win": 8.4,
+              "pla": 2.6
+            },
+            "12": {
+              "win": 11.0,
+              "pla": 3.4
+            },
+            "13": {
+              "win": 12.0,
+              "pla": 3.3
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 28.0,
+              "2-11": 20.0,
+              "2-10": 48.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              13,
+              11,
+              10
+            ],
+            "pairs": {
+              "2-13": 8.8,
+              "2-11": 7.9,
+              "2-10": 15.0
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "華麗再勝",
+          "win_odds": 10.0,
+          "place_odds": 3.1,
+          "win_drop_vs_0300_pct": 2.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "滿心星",
+          "win_odds": 7.8,
+          "place_odds": 2.6,
+          "win_drop_vs_0300_pct": -16.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "皇龍飛將",
+          "win_odds": 11.0,
+          "place_odds": 4.0,
+          "win_drop_vs_0300_pct": -26.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "專業大師",
+          "win_odds": 43.0,
+          "place_odds": 9.5,
+          "win_drop_vs_0300_pct": 22.9,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "泰坦",
+          "win_odds": 7.4,
+          "place_odds": 3.3,
+          "win_drop_vs_0300_pct": 8.8,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "勁勇皇駒",
+          "win_odds": 13.0,
+          "place_odds": 4.7,
+          "win_drop_vs_0300_pct": 30.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "安泰",
+          "win_odds": 5.2,
+          "place_odds": 2.3,
+          "win_drop_vs_0300_pct": 4.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "開心宇宙",
+          "win_odds": 21.0,
+          "place_odds": 6.0,
+          "win_drop_vs_0300_pct": 23.5,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "榮利雙收",
+          "win_odds": 18.0,
+          "place_odds": 5.6,
+          "win_drop_vs_0300_pct": -10.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "暴風之子",
+          "win_odds": 11.0,
+          "place_odds": 3.2,
+          "win_drop_vs_0300_pct": -15.4,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "哪吒",
+          "win_odds": 8.4,
+          "place_odds": 2.6,
+          "win_drop_vs_0300_pct": 7.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "奮鬥心",
+          "win_odds": 11.0,
+          "place_odds": 3.4,
+          "win_drop_vs_0300_pct": 0.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "精明選擇",
+          "win_odds": 12.0,
+          "place_odds": 3.3,
+          "win_drop_vs_0300_pct": -14.3,
+          "win_drop_vs_t15_pct": null
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 2,
+        "top4": [
+          2,
+          13,
+          11,
+          10
+        ],
+        "pairs": {
+          "2-13": 28.0,
+          "2-11": 20.0,
+          "2-10": 48.0
+        }
+      },
+      "last_sell_status": "START_SELL",
+      "top4_qp_odds": {
+        "banker": 2,
+        "top4": [
+          2,
+          13,
+          11,
+          10
+        ],
+        "pairs": {
+          "2-13": 8.8,
+          "2-11": 7.9,
+          "2-10": 15.0
+        }
+      }
+    },
+    "8": {
+      "post_time": "16:05",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:13+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:56.053+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 6.7,
+              "pla": 2.3
+            },
+            "2": {
+              "win": 7.8,
+              "pla": 2.6
+            },
+            "3": {
+              "win": 23.0,
+              "pla": 5.8
+            },
+            "4": {
+              "win": 3.6,
+              "pla": 2.2
+            },
+            "5": {
+              "win": 6.3,
+              "pla": 2.3
+            },
+            "6": {
+              "win": 25.0,
+              "pla": 5.8
+            },
+            "7": {
+              "win": 24.0,
+              "pla": 4.9
+            },
+            "8": {
+              "win": 32.0,
+              "pla": 7.8
+            },
+            "9": {
+              "win": 16.0,
+              "pla": 4.4
+            },
+            "10": {
+              "win": 25.0,
+              "pla": 5.2
+            },
+            "11": {
+              "win": 27.0,
+              "pla": 6.4
+            },
+            "12": {
+              "win": 19.0,
+              "pla": 5.2
+            },
+            "13": {
+              "win": 26.0,
+              "pla": 5.7
+            },
+            "14": {
+              "win": 7.8,
+              "pla": 3.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 21.0,
+              "2-4": 14.0,
+              "2-3": 103.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:46.963+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 6.7,
+              "pla": 2.1
+            },
+            "2": {
+              "win": 7.0,
+              "pla": 2.3
+            },
+            "3": {
+              "win": 24.0,
+              "pla": 4.3
+            },
+            "4": {
+              "win": 3.4,
+              "pla": 2.1
+            },
+            "5": {
+              "win": 6.5,
+              "pla": 2.4
+            },
+            "6": {
+              "win": 27.0,
+              "pla": 6.2
+            },
+            "7": {
+              "win": 25.0,
+              "pla": 5.5
+            },
+            "8": {
+              "win": 34.0,
+              "pla": 8.5
+            },
+            "9": {
+              "win": 18.0,
+              "pla": 5.0
+            },
+            "10": {
+              "win": 26.0,
+              "pla": 6.3
+            },
+            "11": {
+              "win": 27.0,
+              "pla": 6.8
+            },
+            "12": {
+              "win": 22.0,
+              "pla": 5.9
+            },
+            "13": {
+              "win": 27.0,
+              "pla": 5.6
+            },
+            "14": {
+              "win": 8.1,
+              "pla": 3.0
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 19.0,
+              "2-4": 14.0,
+              "2-3": 92.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 6.1,
+              "2-4": 5.4,
+              "2-3": 26.0
+            }
+          }
+        },
+        "R3_payout": {
+          "captured_at": "2026-12-26T13:47:27+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:46.967+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 6.4,
+              "pla": 2.3
+            },
+            "2": {
+              "win": 7.4,
+              "pla": 2.4
+            },
+            "3": {
+              "win": 21.0,
+              "pla": 2.8
+            },
+            "4": {
+              "win": 3.5,
+              "pla": 2.2
+            },
+            "5": {
+              "win": 6.7,
+              "pla": 2.5
+            },
+            "6": {
+              "win": 28.0,
+              "pla": 6.7
+            },
+            "7": {
+              "win": 19.0,
+              "pla": 5.0
+            },
+            "8": {
+              "win": 36.0,
+              "pla": 9.3
+            },
+            "9": {
+              "win": 17.0,
+              "pla": 5.0
+            },
+            "10": {
+              "win": 28.0,
+              "pla": 6.9
+            },
+            "11": {
+              "win": 28.0,
+              "pla": 7.3
+            },
+            "12": {
+              "win": 25.0,
+              "pla": 6.4
+            },
+            "13": {
+              "win": 26.0,
+              "pla": 5.5
+            },
+            "14": {
+              "win": 8.1,
+              "pla": 2.9
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 18.0,
+              "2-4": 13.0,
+              "2-3": 88.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 5.9,
+              "2-4": 5.2,
+              "2-3": 24.0
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:46.967+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 6.4,
+              "pla": 2.3
+            },
+            "2": {
+              "win": 7.4,
+              "pla": 2.4
+            },
+            "3": {
+              "win": 21.0,
+              "pla": 2.8
+            },
+            "4": {
+              "win": 3.5,
+              "pla": 2.2
+            },
+            "5": {
+              "win": 6.7,
+              "pla": 2.5
+            },
+            "6": {
+              "win": 28.0,
+              "pla": 6.7
+            },
+            "7": {
+              "win": 19.0,
+              "pla": 5.0
+            },
+            "8": {
+              "win": 36.0,
+              "pla": 9.3
+            },
+            "9": {
+              "win": 17.0,
+              "pla": 5.0
+            },
+            "10": {
+              "win": 28.0,
+              "pla": 6.9
+            },
+            "11": {
+              "win": 28.0,
+              "pla": 7.3
+            },
+            "12": {
+              "win": 25.0,
+              "pla": 6.4
+            },
+            "13": {
+              "win": 26.0,
+              "pla": 5.5
+            },
+            "14": {
+              "win": 8.1,
+              "pla": 2.9
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 18.0,
+              "2-4": 13.0,
+              "2-3": 88.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 5.9,
+              "2-4": 5.2,
+              "2-3": 24.0
+            }
+          }
+        },
+        "R4_payout": {
+          "captured_at": "2026-12-26T14:08:35+08:00",
+          "hkjc_updated_at": "2026-12-26T14:05:46.975+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 6.3,
+              "pla": 2.2
+            },
+            "2": {
+              "win": 7.5,
+              "pla": 2.4
+            },
+            "3": {
+              "win": 21.0,
+              "pla": 3.0
+            },
+            "4": {
+              "win": 3.5,
+              "pla": 2.2
+            },
+            "5": {
+              "win": 6.5,
+              "pla": 2.6
+            },
+            "6": {
+              "win": 29.0,
+              "pla": 6.9
+            },
+            "7": {
+              "win": 18.0,
+              "pla": 4.7
+            },
+            "8": {
+              "win": 37.0,
+              "pla": 9.3
+            },
+            "9": {
+              "win": 17.0,
+              "pla": 5.1
+            },
+            "10": {
+              "win": 28.0,
+              "pla": 6.9
+            },
+            "11": {
+              "win": 28.0,
+              "pla": 7.5
+            },
+            "12": {
+              "win": 26.0,
+              "pla": 6.7
+            },
+            "13": {
+              "win": 27.0,
+              "pla": 5.6
+            },
+            "14": {
+              "win": 8.1,
+              "pla": 2.7
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 18.0,
+              "2-4": 13.0,
+              "2-3": 86.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 5.8,
+              "2-4": 5.3,
+              "2-3": 24.0
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T14:15:46.968+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 6.4,
+              "pla": 2.3
+            },
+            "2": {
+              "win": 7.5,
+              "pla": 2.5
+            },
+            "3": {
+              "win": 21.0,
+              "pla": 3.1
+            },
+            "4": {
+              "win": 3.5,
+              "pla": 2.2
+            },
+            "5": {
+              "win": 6.5,
+              "pla": 2.7
+            },
+            "6": {
+              "win": 29.0,
+              "pla": 7.1
+            },
+            "7": {
+              "win": 18.0,
+              "pla": 4.9
+            },
+            "8": {
+              "win": 37.0,
+              "pla": 9.5
+            },
+            "9": {
+              "win": 17.0,
+              "pla": 5.2
+            },
+            "10": {
+              "win": 28.0,
+              "pla": 6.9
+            },
+            "11": {
+              "win": 29.0,
+              "pla": 7.7
+            },
+            "12": {
+              "win": 26.0,
+              "pla": 7.0
+            },
+            "13": {
+              "win": 27.0,
+              "pla": 5.7
+            },
+            "14": {
+              "win": 7.9,
+              "pla": 2.3
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 18.0,
+              "2-4": 13.0,
+              "2-3": 86.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              4,
+              3
+            ],
+            "pairs": {
+              "2-14": 5.9,
+              "2-4": 5.2,
+              "2-3": 24.0
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "好好戀愛",
+          "win_odds": 6.4,
+          "place_odds": 2.3,
+          "win_drop_vs_0300_pct": -4.5,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "好評如潮",
+          "win_odds": 7.5,
+          "place_odds": 2.5,
+          "win_drop_vs_0300_pct": -3.8,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "領創優勢",
+          "win_odds": 21.0,
+          "place_odds": 3.1,
+          "win_drop_vs_0300_pct": -8.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "阿米之光",
+          "win_odds": 3.5,
+          "place_odds": 2.2,
+          "win_drop_vs_0300_pct": -2.8,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "㩒住贏",
+          "win_odds": 6.5,
+          "place_odds": 2.7,
+          "win_drop_vs_0300_pct": 3.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "叻叻熊",
+          "win_odds": 29.0,
+          "place_odds": 7.1,
+          "win_drop_vs_0300_pct": 16.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "八拾加八",
+          "win_odds": 18.0,
+          "place_odds": 4.9,
+          "win_drop_vs_0300_pct": -25.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "安路",
+          "win_odds": 37.0,
+          "place_odds": 9.5,
+          "win_drop_vs_0300_pct": 15.6,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "神衝萬里",
+          "win_odds": 17.0,
+          "place_odds": 5.2,
+          "win_drop_vs_0300_pct": 6.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "嶺翰英雄",
+          "win_odds": 28.0,
+          "place_odds": 6.9,
+          "win_drop_vs_0300_pct": 12.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "青春飛馳",
+          "win_odds": 29.0,
+          "place_odds": 7.7,
+          "win_drop_vs_0300_pct": 7.4,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "滬上金尊",
+          "win_odds": 26.0,
+          "place_odds": 7.0,
+          "win_drop_vs_0300_pct": 36.8,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "超力量",
+          "win_odds": 27.0,
+          "place_odds": 5.7,
+          "win_drop_vs_0300_pct": 3.8,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "祥勝鷹駒",
+          "win_odds": 7.9,
+          "place_odds": 2.3,
+          "win_drop_vs_0300_pct": 1.3,
+          "win_drop_vs_t15_pct": null
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 2,
+        "top4": [
+          2,
+          14,
+          4,
+          3
+        ],
+        "pairs": {
+          "2-14": 18.0,
+          "2-4": 13.0,
+          "2-3": 86.0
+        }
+      },
+      "last_sell_status": "START_SELL",
+      "top4_qp_odds": {
+        "banker": 2,
+        "top4": [
+          2,
+          14,
+          4,
+          3
+        ],
+        "pairs": {
+          "2-14": 5.9,
+          "2-4": 5.2,
+          "2-3": 24.0
+        }
+      }
+    },
+    "9": {
+      "post_time": "16:35",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:13+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:51.099+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.5,
+              "pla": 1.7
+            },
+            "2": {
+              "win": 14.0,
+              "pla": 4.3
+            },
+            "3": {
+              "win": 6.0,
+              "pla": 1.7
+            },
+            "4": {
+              "win": 17.0,
+              "pla": 5.0
+            },
+            "5": {
+              "win": 3.7,
+              "pla": 1.7
+            },
+            "6": {
+              "win": 70.0,
+              "pla": 16.0
+            },
+            "7": {
+              "win": 65.0,
+              "pla": 16.0
+            },
+            "8": {
+              "win": 16.0,
+              "pla": 5.0
+            },
+            "9": {
+              "win": 9.4,
+              "pla": 4.0
+            },
+            "10": {
+              "win": 29.0,
+              "pla": 8.8
+            },
+            "11": {
+              "win": 16.0,
+              "pla": 5.5
+            },
+            "12": {
+              "win": 56.0,
+              "pla": 13.0
+            },
+            "13": {
+              "win": 9.7,
+              "pla": 3.1
+            },
+            "14": {
+              "win": 19.0,
+              "pla": 5.2
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 206.0,
+              "2-13": 75.0,
+              "2-9": 67.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:40.304+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.5,
+              "pla": 2.2
+            },
+            "2": {
+              "win": 14.0,
+              "pla": 4.4
+            },
+            "3": {
+              "win": 5.8,
+              "pla": 1.6
+            },
+            "4": {
+              "win": 17.0,
+              "pla": 4.6
+            },
+            "5": {
+              "win": 3.4,
+              "pla": 1.7
+            },
+            "6": {
+              "win": 75.0,
+              "pla": 17.0
+            },
+            "7": {
+              "win": 71.0,
+              "pla": 15.0
+            },
+            "8": {
+              "win": 22.0,
+              "pla": 6.3
+            },
+            "9": {
+              "win": 10.0,
+              "pla": 3.4
+            },
+            "10": {
+              "win": 36.0,
+              "pla": 8.6
+            },
+            "11": {
+              "win": 17.0,
+              "pla": 5.1
+            },
+            "12": {
+              "win": 57.0,
+              "pla": 12.0
+            },
+            "13": {
+              "win": 8.2,
+              "pla": 2.8
+            },
+            "14": {
+              "win": 18.0,
+              "pla": 4.5
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 207.0,
+              "2-13": 75.0,
+              "2-9": 67.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 52.0,
+              "2-13": 18.0,
+              "2-9": 17.0
+            }
+          }
+        },
+        "R3_payout": {
+          "captured_at": "2026-12-26T13:47:27+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:40.302+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.7,
+              "pla": 2.2
+            },
+            "2": {
+              "win": 14.0,
+              "pla": 4.0
+            },
+            "3": {
+              "win": 5.3,
+              "pla": 1.7
+            },
+            "4": {
+              "win": 19.0,
+              "pla": 4.8
+            },
+            "5": {
+              "win": 3.4,
+              "pla": 1.8
+            },
+            "6": {
+              "win": 79.0,
+              "pla": 17.0
+            },
+            "7": {
+              "win": 74.0,
+              "pla": 15.0
+            },
+            "8": {
+              "win": 26.0,
+              "pla": 6.6
+            },
+            "9": {
+              "win": 10.0,
+              "pla": 2.9
+            },
+            "10": {
+              "win": 37.0,
+              "pla": 8.1
+            },
+            "11": {
+              "win": 18.0,
+              "pla": 5.1
+            },
+            "12": {
+              "win": 66.0,
+              "pla": 12.0
+            },
+            "13": {
+              "win": 8.0,
+              "pla": 2.5
+            },
+            "14": {
+              "win": 19.0,
+              "pla": 4.6
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 203.0,
+              "2-13": 76.0,
+              "2-9": 59.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 50.0,
+              "2-13": 19.0,
+              "2-9": 15.0
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:40.302+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.7,
+              "pla": 2.2
+            },
+            "2": {
+              "win": 14.0,
+              "pla": 4.0
+            },
+            "3": {
+              "win": 5.3,
+              "pla": 1.7
+            },
+            "4": {
+              "win": 19.0,
+              "pla": 4.8
+            },
+            "5": {
+              "win": 3.4,
+              "pla": 1.8
+            },
+            "6": {
+              "win": 79.0,
+              "pla": 17.0
+            },
+            "7": {
+              "win": 74.0,
+              "pla": 15.0
+            },
+            "8": {
+              "win": 26.0,
+              "pla": 6.6
+            },
+            "9": {
+              "win": 10.0,
+              "pla": 2.9
+            },
+            "10": {
+              "win": 37.0,
+              "pla": 8.1
+            },
+            "11": {
+              "win": 18.0,
+              "pla": 5.1
+            },
+            "12": {
+              "win": 66.0,
+              "pla": 12.0
+            },
+            "13": {
+              "win": 8.0,
+              "pla": 2.5
+            },
+            "14": {
+              "win": 19.0,
+              "pla": 4.6
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 203.0,
+              "2-13": 76.0,
+              "2-9": 59.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 50.0,
+              "2-13": 19.0,
+              "2-9": 15.0
+            }
+          }
+        },
+        "R4_payout": {
+          "captured_at": "2026-12-26T14:08:35+08:00",
+          "hkjc_updated_at": "2026-12-26T14:05:40.344+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.8,
+              "pla": 2.3
+            },
+            "2": {
+              "win": 14.0,
+              "pla": 4.1
+            },
+            "3": {
+              "win": 5.3,
+              "pla": 1.8
+            },
+            "4": {
+              "win": 19.0,
+              "pla": 4.8
+            },
+            "5": {
+              "win": 3.4,
+              "pla": 1.8
+            },
+            "6": {
+              "win": 81.0,
+              "pla": 17.0
+            },
+            "7": {
+              "win": 75.0,
+              "pla": 15.0
+            },
+            "8": {
+              "win": 27.0,
+              "pla": 6.8
+            },
+            "9": {
+              "win": 10.0,
+              "pla": 2.9
+            },
+            "10": {
+              "win": 38.0,
+              "pla": 8.2
+            },
+            "11": {
+              "win": 19.0,
+              "pla": 5.2
+            },
+            "12": {
+              "win": 66.0,
+              "pla": 13.0
+            },
+            "13": {
+              "win": 8.0,
+              "pla": 2.3
+            },
+            "14": {
+              "win": 15.0,
+              "pla": 4.2
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 201.0,
+              "2-13": 75.0,
+              "2-9": 59.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 50.0,
+              "2-13": 19.0,
+              "2-9": 14.0
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T14:15:40.302+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 5.7,
+              "pla": 2.4
+            },
+            "2": {
+              "win": 13.0,
+              "pla": 3.8
+            },
+            "3": {
+              "win": 5.3,
+              "pla": 1.8
+            },
+            "4": {
+              "win": 19.0,
+              "pla": 4.9
+            },
+            "5": {
+              "win": 3.4,
+              "pla": 1.7
+            },
+            "6": {
+              "win": 82.0,
+              "pla": 18.0
+            },
+            "7": {
+              "win": 76.0,
+              "pla": 15.0
+            },
+            "8": {
+              "win": 26.0,
+              "pla": 6.7
+            },
+            "9": {
+              "win": 10.0,
+              "pla": 2.9
+            },
+            "10": {
+              "win": 39.0,
+              "pla": 8.4
+            },
+            "11": {
+              "win": 19.0,
+              "pla": 5.3
+            },
+            "12": {
+              "win": 68.0,
+              "pla": 13.0
+            },
+            "13": {
+              "win": 8.2,
+              "pla": 2.4
+            },
+            "14": {
+              "win": 15.0,
+              "pla": 4.3
+            }
+          },
+          "top4_q_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 204.0,
+              "2-13": 75.0,
+              "2-9": 57.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 2,
+            "top4": [
+              2,
+              14,
+              13,
+              9
+            ],
+            "pairs": {
+              "2-14": 50.0,
+              "2-13": 19.0,
+              "2-9": 14.0
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "八仟好運",
+          "win_odds": 5.7,
+          "place_odds": 2.4,
+          "win_drop_vs_0300_pct": 3.6,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "彪形勇將",
+          "win_odds": 13.0,
+          "place_odds": 3.8,
+          "win_drop_vs_0300_pct": -7.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "幸運多彩",
+          "win_odds": 5.3,
+          "place_odds": 1.8,
+          "win_drop_vs_0300_pct": -11.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "開心三寶",
+          "win_odds": 19.0,
+          "place_odds": 4.9,
+          "win_drop_vs_0300_pct": 11.8,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "牽旺富星",
+          "win_odds": 3.4,
+          "place_odds": 1.7,
+          "win_drop_vs_0300_pct": -8.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "綫路桂冠",
+          "win_odds": 82.0,
+          "place_odds": 18.0,
+          "win_drop_vs_0300_pct": 17.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "高度評價",
+          "win_odds": 76.0,
+          "place_odds": 15.0,
+          "win_drop_vs_0300_pct": 16.9,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "馬馳登",
+          "win_odds": 26.0,
+          "place_odds": 6.7,
+          "win_drop_vs_0300_pct": 62.5,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "盈妮威楓",
+          "win_odds": 10.0,
+          "place_odds": 2.9,
+          "win_drop_vs_0300_pct": 6.4,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "天風雲",
+          "win_odds": 39.0,
+          "place_odds": 8.4,
+          "win_drop_vs_0300_pct": 34.5,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "戀愛狂",
+          "win_odds": 19.0,
+          "place_odds": 5.3,
+          "win_drop_vs_0300_pct": 18.8,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "心中之星",
+          "win_odds": 68.0,
+          "place_odds": 13.0,
+          "win_drop_vs_0300_pct": 21.4,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "久久為軍",
+          "win_odds": 8.2,
+          "place_odds": 2.4,
+          "win_drop_vs_0300_pct": -15.5,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "準希望",
+          "win_odds": 15.0,
+          "place_odds": 4.3,
+          "win_drop_vs_0300_pct": -21.1,
+          "win_drop_vs_t15_pct": null
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 2,
+        "top4": [
+          2,
+          14,
+          13,
+          9
+        ],
+        "pairs": {
+          "2-14": 204.0,
+          "2-13": 75.0,
+          "2-9": 57.0
+        }
+      },
+      "last_sell_status": "START_SELL",
+      "top4_qp_odds": {
+        "banker": 2,
+        "top4": [
+          2,
+          14,
+          13,
+          9
+        ],
+        "pairs": {
+          "2-14": 50.0,
+          "2-13": 19.0,
+          "2-9": 14.0
+        }
+      }
+    },
+    "10": {
+      "post_time": "17:10",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:14+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:56.970+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 4.3,
+              "pla": 1.5
+            },
+            "2": {
+              "win": 25.0,
+              "pla": 7.1
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 2.4
+            },
+            "4": {
+              "win": 9.4,
+              "pla": 3.4
+            },
+            "5": {
+              "win": 4.1,
+              "pla": 2.8
+            },
+            "6": {
+              "win": 25.0,
+              "pla": 6.2
+            },
+            "7": {
+              "win": 72.0,
+              "pla": 18.0
+            },
+            "8": {
+              "win": 45.0,
+              "pla": 13.0
+            },
+            "9": {
+              "win": 15.0,
+              "pla": 4.5
+            },
+            "10": {
+              "win": 11.0,
+              "pla": 3.0
+            },
+            "11": {
+              "win": 19.0,
+              "pla": 3.9
+            },
+            "12": {
+              "win": 30.0,
+              "pla": 8.2
+            },
+            "13": {
+              "win": 6.2,
+              "pla": 2.4
+            },
+            "14": {
+              "win": 25.0,
+              "pla": 7.3
+            }
+          },
+          "top4_q_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 22.0,
+              "3-5": 29.0,
+              "3-13": 55.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:21.168+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 3.7,
+              "pla": 1.4
+            },
+            "2": {
+              "win": 23.0,
+              "pla": 5.7
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 3.0
+            },
+            "4": {
+              "win": 9.2,
+              "pla": 3.0
+            },
+            "5": {
+              "win": 4.8,
+              "pla": 2.5
+            },
+            "6": {
+              "win": 25.0,
+              "pla": 5.6
+            },
+            "7": {
+              "win": 77.0,
+              "pla": 17.0
+            },
+            "8": {
+              "win": 37.0,
+              "pla": 9.2
+            },
+            "9": {
+              "win": 13.0,
+              "pla": 4.0
+            },
+            "10": {
+              "win": 12.0,
+              "pla": 3.6
+            },
+            "11": {
+              "win": 31.0,
+              "pla": 7.0
+            },
+            "12": {
+              "win": 31.0,
+              "pla": 7.8
+            },
+            "13": {
+              "win": 6.3,
+              "pla": 2.4
+            },
+            "14": {
+              "win": 23.0,
+              "pla": 6.6
+            }
+          },
+          "top4_q_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 23.0,
+              "3-5": 32.0,
+              "3-13": 57.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 8.5,
+              "3-5": 11.0,
+              "3-13": 14.0
+            }
+          }
+        },
+        "R3_payout": {
+          "captured_at": "2026-12-26T13:47:27+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:21.151+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 3.5,
+              "pla": 1.6
+            },
+            "2": {
+              "win": 24.0,
+              "pla": 5.3
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 3.3
+            },
+            "4": {
+              "win": 8.8,
+              "pla": 2.7
+            },
+            "5": {
+              "win": 4.9,
+              "pla": 2.3
+            },
+            "6": {
+              "win": 25.0,
+              "pla": 5.8
+            },
+            "7": {
+              "win": 76.0,
+              "pla": 17.0
+            },
+            "8": {
+              "win": 37.0,
+              "pla": 8.6
+            },
+            "9": {
+              "win": 13.0,
+              "pla": 3.7
+            },
+            "10": {
+              "win": 12.0,
+              "pla": 3.5
+            },
+            "11": {
+              "win": 34.0,
+              "pla": 7.6
+            },
+            "12": {
+              "win": 31.0,
+              "pla": 7.6
+            },
+            "13": {
+              "win": 6.3,
+              "pla": 2.4
+            },
+            "14": {
+              "win": 24.0,
+              "pla": 6.7
+            }
+          },
+          "top4_q_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 23.0,
+              "3-5": 33.0,
+              "3-13": 58.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 8.6,
+              "3-5": 11.0,
+              "3-13": 15.0
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:21.151+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 3.5,
+              "pla": 1.6
+            },
+            "2": {
+              "win": 24.0,
+              "pla": 5.3
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 3.3
+            },
+            "4": {
+              "win": 8.8,
+              "pla": 2.7
+            },
+            "5": {
+              "win": 4.9,
+              "pla": 2.3
+            },
+            "6": {
+              "win": 25.0,
+              "pla": 5.8
+            },
+            "7": {
+              "win": 76.0,
+              "pla": 17.0
+            },
+            "8": {
+              "win": 37.0,
+              "pla": 8.6
+            },
+            "9": {
+              "win": 13.0,
+              "pla": 3.7
+            },
+            "10": {
+              "win": 12.0,
+              "pla": 3.5
+            },
+            "11": {
+              "win": 34.0,
+              "pla": 7.6
+            },
+            "12": {
+              "win": 31.0,
+              "pla": 7.6
+            },
+            "13": {
+              "win": 6.3,
+              "pla": 2.4
+            },
+            "14": {
+              "win": 24.0,
+              "pla": 6.7
+            }
+          },
+          "top4_q_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 23.0,
+              "3-5": 33.0,
+              "3-13": 58.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 8.6,
+              "3-5": 11.0,
+              "3-13": 15.0
+            }
+          }
+        },
+        "R4_payout": {
+          "captured_at": "2026-12-26T14:08:35+08:00",
+          "hkjc_updated_at": "2026-12-26T14:05:21.152+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 3.5,
+              "pla": 1.6
+            },
+            "2": {
+              "win": 25.0,
+              "pla": 5.4
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 3.3
+            },
+            "4": {
+              "win": 8.8,
+              "pla": 2.6
+            },
+            "5": {
+              "win": 4.9,
+              "pla": 2.3
+            },
+            "6": {
+              "win": 25.0,
+              "pla": 5.9
+            },
+            "7": {
+              "win": 77.0,
+              "pla": 17.0
+            },
+            "8": {
+              "win": 37.0,
+              "pla": 8.7
+            },
+            "9": {
+              "win": 12.0,
+              "pla": 3.3
+            },
+            "10": {
+              "win": 13.0,
+              "pla": 3.6
+            },
+            "11": {
+              "win": 35.0,
+              "pla": 7.8
+            },
+            "12": {
+              "win": 32.0,
+              "pla": 7.6
+            },
+            "13": {
+              "win": 6.4,
+              "pla": 2.4
+            },
+            "14": {
+              "win": 25.0,
+              "pla": 6.8
+            }
+          },
+          "top4_q_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 23.0,
+              "3-5": 33.0,
+              "3-13": 58.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 8.6,
+              "3-5": 11.0,
+              "3-13": 15.0
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T14:15:21.154+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 3.5,
+              "pla": 1.6
+            },
+            "2": {
+              "win": 25.0,
+              "pla": 5.5
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 3.4
+            },
+            "4": {
+              "win": 8.9,
+              "pla": 2.7
+            },
+            "5": {
+              "win": 4.9,
+              "pla": 2.3
+            },
+            "6": {
+              "win": 25.0,
+              "pla": 6.0
+            },
+            "7": {
+              "win": 78.0,
+              "pla": 17.0
+            },
+            "8": {
+              "win": 38.0,
+              "pla": 8.8
+            },
+            "9": {
+              "win": 12.0,
+              "pla": 3.3
+            },
+            "10": {
+              "win": 13.0,
+              "pla": 3.6
+            },
+            "11": {
+              "win": 35.0,
+              "pla": 8.0
+            },
+            "12": {
+              "win": 32.0,
+              "pla": 7.8
+            },
+            "13": {
+              "win": 6.3,
+              "pla": 2.4
+            },
+            "14": {
+              "win": 25.0,
+              "pla": 6.9
+            }
+          },
+          "top4_q_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 23.0,
+              "3-5": 33.0,
+              "3-13": 57.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 3,
+            "top4": [
+              3,
+              1,
+              5,
+              13
+            ],
+            "pairs": {
+              "3-1": 8.6,
+              "3-5": 11.0,
+              "3-13": 15.0
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "重新出發",
+          "win_odds": 3.5,
+          "place_odds": 1.6,
+          "win_drop_vs_0300_pct": -18.6,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "遙遙領先",
+          "win_odds": 25.0,
+          "place_odds": 5.5,
+          "win_drop_vs_0300_pct": 0.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "火尖槍",
+          "win_odds": 12.0,
+          "place_odds": 3.4,
+          "win_drop_vs_0300_pct": 0.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "開心指數",
+          "win_odds": 8.9,
+          "place_odds": 2.7,
+          "win_drop_vs_0300_pct": -5.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "環保巨星",
+          "win_odds": 4.9,
+          "place_odds": 2.3,
+          "win_drop_vs_0300_pct": 19.5,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "飛躍英雄",
+          "win_odds": 25.0,
+          "place_odds": 6.0,
+          "win_drop_vs_0300_pct": 0.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "睿明途嘉",
+          "win_odds": 78.0,
+          "place_odds": 17.0,
+          "win_drop_vs_0300_pct": 8.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "比特風雲",
+          "win_odds": 38.0,
+          "place_odds": 8.8,
+          "win_drop_vs_0300_pct": -15.6,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "精英高球",
+          "win_odds": 12.0,
+          "place_odds": 3.3,
+          "win_drop_vs_0300_pct": -20.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "爆冷猴王",
+          "win_odds": 13.0,
+          "place_odds": 3.6,
+          "win_drop_vs_0300_pct": 18.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "青泉寶",
+          "win_odds": 35.0,
+          "place_odds": 8.0,
+          "win_drop_vs_0300_pct": 84.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "八威昇騰",
+          "win_odds": 32.0,
+          "place_odds": 7.8,
+          "win_drop_vs_0300_pct": 6.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "輝煌猛將",
+          "win_odds": 6.3,
+          "place_odds": 2.4,
+          "win_drop_vs_0300_pct": 1.6,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "客家福星",
+          "win_odds": 25.0,
+          "place_odds": 6.9,
+          "win_drop_vs_0300_pct": 0.0,
+          "win_drop_vs_t15_pct": null
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 3,
+        "top4": [
+          3,
+          1,
+          5,
+          13
+        ],
+        "pairs": {
+          "3-1": 23.0,
+          "3-5": 33.0,
+          "3-13": 57.0
+        }
+      },
+      "last_sell_status": "START_SELL",
+      "top4_qp_odds": {
+        "banker": 3,
+        "top4": [
+          3,
+          1,
+          5,
+          13
+        ],
+        "pairs": {
+          "3-1": 8.6,
+          "3-5": 11.0,
+          "3-13": 15.0
+        }
+      }
+    },
+    "11": {
+      "post_time": "17:45",
+      "snapshots": {
+        "manual": {
+          "captured_at": "2026-12-26T01:36:14+08:00",
+          "hkjc_updated_at": "2026-12-26T01:35:08.398+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 38.0,
+              "pla": 7.7
+            },
+            "2": {
+              "win": 7.6,
+              "pla": 2.7
+            },
+            "3": {
+              "win": 32.0,
+              "pla": 9.0
+            },
+            "4": {
+              "win": 25.0,
+              "pla": 5.6
+            },
+            "5": {
+              "win": 11.0,
+              "pla": 2.4
+            },
+            "6": {
+              "win": 9.1,
+              "pla": 2.7
+            },
+            "7": {
+              "win": 10.0,
+              "pla": 3.1
+            },
+            "8": {
+              "win": 36.0,
+              "pla": 7.8
+            },
+            "9": {
+              "win": 47.0,
+              "pla": 9.8
+            },
+            "10": {
+              "win": 30.0,
+              "pla": 7.5
+            },
+            "11": {
+              "win": 35.0,
+              "pla": 7.8
+            },
+            "12": {
+              "win": 15.0,
+              "pla": 3.7
+            },
+            "13": {
+              "win": 2.2,
+              "pla": 1.4
+            },
+            "14": {
+              "win": 15.0,
+              "pla": 3.4
+            }
+          },
+          "top4_q_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 33.0,
+              "4-2": 52.0,
+              "4-12": 207.0
+            }
+          }
+        },
+        "R1-60m": {
+          "captured_at": "2026-12-26T11:44:30+08:00",
+          "hkjc_updated_at": "2026-12-26T11:40:42.984+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 40.0,
+              "pla": 9.0
+            },
+            "2": {
+              "win": 7.0,
+              "pla": 2.4
+            },
+            "3": {
+              "win": 37.0,
+              "pla": 10.0
+            },
+            "4": {
+              "win": 23.0,
+              "pla": 5.8
+            },
+            "5": {
+              "win": 12.0,
+              "pla": 2.9
+            },
+            "6": {
+              "win": 6.5,
+              "pla": 2.2
+            },
+            "7": {
+              "win": 13.0,
+              "pla": 4.1
+            },
+            "8": {
+              "win": 35.0,
+              "pla": 8.1
+            },
+            "9": {
+              "win": 38.0,
+              "pla": 7.5
+            },
+            "10": {
+              "win": 29.0,
+              "pla": 7.2
+            },
+            "11": {
+              "win": 41.0,
+              "pla": 9.6
+            },
+            "12": {
+              "win": 12.0,
+              "pla": 3.5
+            },
+            "13": {
+              "win": 2.4,
+              "pla": 1.3
+            },
+            "14": {
+              "win": 13.0,
+              "pla": 3.6
+            }
+          },
+          "top4_q_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 33.0,
+              "4-2": 58.0,
+              "4-12": 236.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 14.0,
+              "4-2": 16.0,
+              "4-12": 70.0
+            }
+          }
+        },
+        "R3_payout": {
+          "captured_at": "2026-12-26T13:47:27+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:42.984+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 42.0,
+              "pla": 9.7
+            },
+            "2": {
+              "win": 7.0,
+              "pla": 2.4
+            },
+            "3": {
+              "win": 39.0,
+              "pla": 10.0
+            },
+            "4": {
+              "win": 25.0,
+              "pla": 6.2
+            },
+            "5": {
+              "win": 13.0,
+              "pla": 2.9
+            },
+            "6": {
+              "win": 5.9,
+              "pla": 2.1
+            },
+            "7": {
+              "win": 15.0,
+              "pla": 4.1
+            },
+            "8": {
+              "win": 39.0,
+              "pla": 8.5
+            },
+            "9": {
+              "win": 38.0,
+              "pla": 7.5
+            },
+            "10": {
+              "win": 31.0,
+              "pla": 7.3
+            },
+            "11": {
+              "win": 44.0,
+              "pla": 9.9
+            },
+            "12": {
+              "win": 13.0,
+              "pla": 3.5
+            },
+            "13": {
+              "win": 2.4,
+              "pla": 1.3
+            },
+            "14": {
+              "win": 14.0,
+              "pla": 3.5
+            }
+          },
+          "top4_q_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 36.0,
+              "4-2": 64.0,
+              "4-12": 265.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 15.0,
+              "4-2": 17.0,
+              "4-12": 72.0
+            }
+          }
+        },
+        "R4-15m": {
+          "captured_at": "2026-12-26T13:48:32+08:00",
+          "hkjc_updated_at": "2026-12-26T13:45:42.984+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 42.0,
+              "pla": 9.7
+            },
+            "2": {
+              "win": 7.0,
+              "pla": 2.4
+            },
+            "3": {
+              "win": 39.0,
+              "pla": 10.0
+            },
+            "4": {
+              "win": 25.0,
+              "pla": 6.2
+            },
+            "5": {
+              "win": 13.0,
+              "pla": 2.9
+            },
+            "6": {
+              "win": 5.9,
+              "pla": 2.1
+            },
+            "7": {
+              "win": 15.0,
+              "pla": 4.1
+            },
+            "8": {
+              "win": 39.0,
+              "pla": 8.5
+            },
+            "9": {
+              "win": 38.0,
+              "pla": 7.5
+            },
+            "10": {
+              "win": 31.0,
+              "pla": 7.3
+            },
+            "11": {
+              "win": 44.0,
+              "pla": 9.9
+            },
+            "12": {
+              "win": 13.0,
+              "pla": 3.5
+            },
+            "13": {
+              "win": 2.4,
+              "pla": 1.3
+            },
+            "14": {
+              "win": 14.0,
+              "pla": 3.5
+            }
+          },
+          "top4_q_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 36.0,
+              "4-2": 64.0,
+              "4-12": 265.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 15.0,
+              "4-2": 17.0,
+              "4-12": 72.0
+            }
+          }
+        },
+        "R4_payout": {
+          "captured_at": "2026-12-26T14:08:35+08:00",
+          "hkjc_updated_at": "2026-12-26T14:05:42.982+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 44.0,
+              "pla": 10.0
+            },
+            "2": {
+              "win": 6.3,
+              "pla": 1.8
+            },
+            "3": {
+              "win": 40.0,
+              "pla": 11.0
+            },
+            "4": {
+              "win": 25.0,
+              "pla": 6.7
+            },
+            "5": {
+              "win": 13.0,
+              "pla": 3.1
+            },
+            "6": {
+              "win": 5.9,
+              "pla": 2.0
+            },
+            "7": {
+              "win": 15.0,
+              "pla": 4.4
+            },
+            "8": {
+              "win": 41.0,
+              "pla": 9.1
+            },
+            "9": {
+              "win": 39.0,
+              "pla": 7.9
+            },
+            "10": {
+              "win": 32.0,
+              "pla": 7.7
+            },
+            "11": {
+              "win": 46.0,
+              "pla": 10.0
+            },
+            "12": {
+              "win": 13.0,
+              "pla": 3.7
+            },
+            "13": {
+              "win": 2.4,
+              "pla": 1.4
+            },
+            "14": {
+              "win": 14.0,
+              "pla": 3.7
+            }
+          },
+          "top4_q_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 36.0,
+              "4-2": 63.0,
+              "4-12": 262.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 14.0,
+              "4-2": 17.0,
+              "4-12": 72.0
+            }
+          }
+        },
+        "R5-15m": {
+          "captured_at": "2026-12-26T14:19:50+08:00",
+          "hkjc_updated_at": "2026-12-26T14:15:42.982+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 44.0,
+              "pla": 10.0
+            },
+            "2": {
+              "win": 6.3,
+              "pla": 1.8
+            },
+            "3": {
+              "win": 41.0,
+              "pla": 11.0
+            },
+            "4": {
+              "win": 26.0,
+              "pla": 6.6
+            },
+            "5": {
+              "win": 13.0,
+              "pla": 3.1
+            },
+            "6": {
+              "win": 5.9,
+              "pla": 2.0
+            },
+            "7": {
+              "win": 15.0,
+              "pla": 4.4
+            },
+            "8": {
+              "win": 41.0,
+              "pla": 9.0
+            },
+            "9": {
+              "win": 40.0,
+              "pla": 8.0
+            },
+            "10": {
+              "win": 32.0,
+              "pla": 7.7
+            },
+            "11": {
+              "win": 46.0,
+              "pla": 10.0
+            },
+            "12": {
+              "win": 13.0,
+              "pla": 3.7
+            },
+            "13": {
+              "win": 2.4,
+              "pla": 1.4
+            },
+            "14": {
+              "win": 14.0,
+              "pla": 3.7
+            }
+          },
+          "top4_q_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 36.0,
+              "4-2": 62.0,
+              "4-12": 258.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              13,
+              2,
+              12
+            ],
+            "pairs": {
+              "4-13": 14.0,
+              "4-2": 17.0,
+              "4-12": 71.0
+            }
+          }
+        }
+      },
+      "latest_runners": [
+        {
+          "horse_no": 1,
+          "horse_name": "會當凌",
+          "win_odds": 44.0,
+          "place_odds": 10.0,
+          "win_drop_vs_0300_pct": 15.8,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "星月飛雲",
+          "win_odds": 6.3,
+          "place_odds": 1.8,
+          "win_drop_vs_0300_pct": -17.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "偵探之神",
+          "win_odds": 41.0,
+          "place_odds": 11.0,
+          "win_drop_vs_0300_pct": 28.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "星運少爵",
+          "win_odds": 26.0,
+          "place_odds": 6.6,
+          "win_drop_vs_0300_pct": 4.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "富國兄弟",
+          "win_odds": 13.0,
+          "place_odds": 3.1,
+          "win_drop_vs_0300_pct": 18.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "競駿皇者",
+          "win_odds": 5.9,
+          "place_odds": 2.0,
+          "win_drop_vs_0300_pct": -35.2,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "天王星",
+          "win_odds": 15.0,
+          "place_odds": 4.4,
+          "win_drop_vs_0300_pct": 50.0,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "獅子精神",
+          "win_odds": 41.0,
+          "place_odds": 9.0,
+          "win_drop_vs_0300_pct": 13.9,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "開心鑽寶",
+          "win_odds": 40.0,
+          "place_odds": 8.0,
+          "win_drop_vs_0300_pct": -14.9,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "萬事順",
+          "win_odds": 32.0,
+          "place_odds": 7.7,
+          "win_drop_vs_0300_pct": 6.7,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "寰宇神采",
+          "win_odds": 46.0,
+          "place_odds": 10.0,
+          "win_drop_vs_0300_pct": 31.4,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "發發發",
+          "win_odds": 13.0,
+          "place_odds": 3.7,
+          "win_drop_vs_0300_pct": -13.3,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "美麗大獎",
+          "win_odds": 2.4,
+          "place_odds": 1.4,
+          "win_drop_vs_0300_pct": 9.1,
+          "win_drop_vs_t15_pct": null
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "國千金",
+          "win_odds": 14.0,
+          "place_odds": 3.7,
+          "win_drop_vs_0300_pct": -6.7,
+          "win_drop_vs_t15_pct": null
+        }
+      ],
+      "top4_q_odds": {
+        "banker": 4,
+        "top4": [
+          4,
+          13,
+          2,
+          12
+        ],
+        "pairs": {
+          "4-13": 36.0,
+          "4-2": 62.0,
+          "4-12": 258.0
+        }
+      },
+      "last_sell_status": "START_SELL",
+      "top4_qp_odds": {
+        "banker": 4,
+        "top4": [
+          4,
+          13,
+          2,
+          12
+        ],
+        "pairs": {
+          "4-13": 14.0,
+          "4-2": 17.0,
+          "4-12": 71.0
+        }
+      }
+    }
+  }
+}

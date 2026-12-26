@@ -1,0 +1,66 @@
+name: HKJC Live Odds Tracker
+
+on:
+  schedule:
+    # 03:00 HKT (19:00 UTC previous day) — 0300 snapshot on racedays
+    - cron: "0 19 * * *"
+    # 11:25 HKT (03:25 UTC) — Day/Twilight raceday continuous runner (R1-60m through final payout)
+    - cron: "25 3 * * *"
+    # 18:05 HKT (10:05 UTC) — Night raceday continuous runner (R1-60m through final payout)
+    - cron: "5 10 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run mode (force / 0300 / day / night)"
+        required: true
+        default: "force"
+        type: choice
+        options:
+          - force
+          - "0300"
+          - day
+          - night
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hkjc-live-odds-${{ github.event.schedule || github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  track-live-odds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Configure git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Run HKJC live odds tracker
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "0 19 * * *" ]; then
+              MODE="0300"
+            elif [ "${{ github.event.schedule }}" = "25 3 * * *" ]; then
+              MODE="day"
+            elif [ "${{ github.event.schedule }}" = "5 10 * * *" ]; then
+              MODE="night"
+            else
+              MODE="force"
+            fi
+          fi
+          echo "Running HKJC live odds tracker in mode: $MODE"
+          python3 -u scripts/live_odds_runner.py --mode "$MODE" --max-mins 350
