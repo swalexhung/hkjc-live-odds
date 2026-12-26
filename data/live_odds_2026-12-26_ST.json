@@ -1,8 +1,8 @@
 {
   "race_date": "2026-12-26",
   "venue": "ST",
-  "updated_at": "2026-12-26T14:55:01+08:00",
-  "last_trigger_tag": "R6-5m",
+  "updated_at": "2026-12-26T14:59:03+08:00",
+  "last_trigger_tag": "R6-1m",
   "next_race_no": 6,
   "races": {
     "1": {
@@ -3445,38 +3445,129 @@
               "1-6": 3.8
             }
           }
+        },
+        "R6-1m": {
+          "captured_at": "2026-12-26T14:59:03+08:00",
+          "hkjc_updated_at": "2026-12-26T14:58:53.018+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 3.1,
+              "pla": 1.5
+            },
+            "2": {
+              "win": 34.0,
+              "pla": 9.0
+            },
+            "3": {
+              "win": 12.0,
+              "pla": 3.5
+            },
+            "4": {
+              "win": 17.0,
+              "pla": 5.7
+            },
+            "5": {
+              "win": 44.0,
+              "pla": 12.0
+            },
+            "6": {
+              "win": 6.6,
+              "pla": 2.2
+            },
+            "7": {
+              "win": 6.5,
+              "pla": 2.6
+            },
+            "8": {
+              "win": 26.0,
+              "pla": 7.5
+            },
+            "9": {
+              "win": 13.0,
+              "pla": 7.3
+            },
+            "10": {
+              "win": 16.0,
+              "pla": 3.1
+            },
+            "11": {
+              "win": 38.0,
+              "pla": 9.3
+            },
+            "12": {
+              "win": 14.0,
+              "pla": 5.0
+            },
+            "13": {
+              "win": 88.0,
+              "pla": 22.0
+            },
+            "14": {
+              "win": 8.4,
+              "pla": 1.8
+            }
+          },
+          "top4_q_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 37.0,
+              "1-2": 47.0,
+              "1-6": 9.4
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 1,
+            "top4": [
+              1,
+              8,
+              2,
+              6
+            ],
+            "pairs": {
+              "1-8": 16.0,
+              "1-2": 19.0,
+              "1-6": 4.0
+            }
+          }
         }
       },
       "latest_runners": [
         {
           "horse_no": 1,
           "horse_name": "八玲瓏",
-          "win_odds": 3.0,
+          "win_odds": 3.1,
           "place_odds": 1.5,
-          "win_drop_vs_0300_pct": 7.1,
-          "win_drop_vs_t15_pct": -6.3
+          "win_drop_vs_0300_pct": 10.7,
+          "win_drop_vs_t15_pct": -3.1
         },
         {
           "horse_no": 2,
           "horse_name": "星火燎原",
-          "win_odds": 32.0,
-          "place_odds": 9.3,
-          "win_drop_vs_0300_pct": 39.1,
-          "win_drop_vs_t15_pct": -11.1
+          "win_odds": 34.0,
+          "place_odds": 9.0,
+          "win_drop_vs_0300_pct": 47.8,
+          "win_drop_vs_t15_pct": -5.6
         },
         {
           "horse_no": 3,
           "horse_name": "砂漿麒星",
-          "win_odds": 11.0,
-          "place_odds": 3.4,
-          "win_drop_vs_0300_pct": 42.9,
-          "win_drop_vs_t15_pct": 10.0
+          "win_odds": 12.0,
+          "place_odds": 3.5,
+          "win_drop_vs_0300_pct": 55.8,
+          "win_drop_vs_t15_pct": 20.0
         },
         {
           "horse_no": 4,
           "horse_name": "領駿輝煌",
           "win_odds": 17.0,
-          "place_odds": 6.0,
+          "place_odds": 5.7,
           "win_drop_vs_0300_pct": -10.5,
           "win_drop_vs_t15_pct": 0.0
         },
@@ -3491,74 +3582,74 @@
         {
           "horse_no": 6,
           "horse_name": "非凡節拍",
-          "win_odds": 6.5,
-          "place_odds": 2.4,
-          "win_drop_vs_0300_pct": -15.6,
-          "win_drop_vs_t15_pct": 4.8
+          "win_odds": 6.6,
+          "place_odds": 2.2,
+          "win_drop_vs_0300_pct": -14.3,
+          "win_drop_vs_t15_pct": 6.5
         },
         {
           "horse_no": 7,
           "horse_name": "太康銘耀",
-          "win_odds": 7.1,
-          "place_odds": 2.5,
-          "win_drop_vs_0300_pct": -12.3,
-          "win_drop_vs_t15_pct": 0.0
+          "win_odds": 6.5,
+          "place_odds": 2.6,
+          "win_drop_vs_0300_pct": -19.8,
+          "win_drop_vs_t15_pct": -8.5
         },
         {
           "horse_no": 8,
           "horse_name": "焰風雲",
-          "win_odds": 24.0,
-          "place_odds": 7.3,
-          "win_drop_vs_0300_pct": 71.4,
-          "win_drop_vs_t15_pct": -4.0
+          "win_odds": 26.0,
+          "place_odds": 7.5,
+          "win_drop_vs_0300_pct": 85.7,
+          "win_drop_vs_t15_pct": 4.0
         },
         {
           "horse_no": 9,
           "horse_name": "維德天下",
-          "win_odds": 11.0,
-          "place_odds": 6.5,
-          "win_drop_vs_0300_pct": -56.0,
-          "win_drop_vs_t15_pct": 14.6
+          "win_odds": 13.0,
+          "place_odds": 7.3,
+          "win_drop_vs_0300_pct": -48.0,
+          "win_drop_vs_t15_pct": 35.4
         },
         {
           "horse_no": 10,
           "horse_name": "溫暖旋風",
-          "win_odds": 18.0,
-          "place_odds": 2.7,
-          "win_drop_vs_0300_pct": -18.2,
-          "win_drop_vs_t15_pct": 0.0
+          "win_odds": 16.0,
+          "place_odds": 3.1,
+          "win_drop_vs_0300_pct": -27.3,
+          "win_drop_vs_t15_pct": -11.1
         },
         {
           "horse_no": 11,
           "horse_name": "時時歡笑",
-          "win_odds": 63.0,
-          "place_odds": 16.0,
-          "win_drop_vs_0300_pct": 18.9,
-          "win_drop_vs_t15_pct": -27.6
+          "win_odds": 38.0,
+          "place_odds": 9.3,
+          "win_drop_vs_0300_pct": -28.3,
+          "win_drop_vs_t15_pct": -56.3
         },
         {
           "horse_no": 12,
           "horse_name": "鋁主角",
           "win_odds": 14.0,
-          "place_odds": 5.3,
+          "place_odds": 5.0,
           "win_drop_vs_0300_pct": 16.7,
           "win_drop_vs_t15_pct": 7.7
         },
         {
           "horse_no": 13,
           "horse_name": "布丁快跑",
-          "win_odds": 82.0,
+          "win_odds": 88.0,
           "place_odds": 22.0,
-          "win_drop_vs_0300_pct": 64.0,
-          "win_drop_vs_t15_pct": -4.7
+          "win_drop_vs_0300_pct": 76.0,
+          "win_drop_vs_t15_pct": 2.3
         },
         {
           "horse_no": 14,
           "horse_name": "小魔怪",
-          "win_odds": 9.1,
-          "place_odds": 1.7,
-          "win_drop_vs_0300_pct": -24.2,
-          "win_drop_vs_t15_pct": 4.6
+          "win_odds": 8.4,
+          "place_odds": 1.8,
+          "win_drop_vs_0300_pct": -30.0,
+          "win_drop_vs_t15_pct": -3.4
         }
       ],
       "top4_q_odds": {
@@ -3570,9 +3661,9 @@
           6
         ],
         "pairs": {
-          "1-8": 32.0,
-          "1-2": 42.0,
-          "1-6": 8.6
+          "1-8": 37.0,
+          "1-2": 47.0,
+          "1-6": 9.4
         }
       },
       "last_sell_status": "START_SELL",
@@ -3585,9 +3676,9 @@
           6
         ],
         "pairs": {
-          "1-8": 15.0,
-          "1-2": 18.0,
-          "1-6": 3.8
+          "1-8": 16.0,
+          "1-2": 19.0,
+          "1-6": 4.0
         }
       }
     },
