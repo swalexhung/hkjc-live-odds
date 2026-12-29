@@ -6,7 +6,7 @@ Auto-discovers any local HKJC raceday (ST or HV), preserves all existing snapsho
 (including 'manual'), and appends snapshots at:
   - 0300 (03:00 HKT on racedays)
   - R1-60m (60 min before Race 1 post_time)
-  - R{n}-15m, R{n}-5m, R{n}-1m (for each race n=1..N)
+  - R{n}-15m, R{n}-5m, R{n}-3m, R{n}-1m (for each race n=1..N)
   - R{n}_payout (immediately upon payout confirmation, capturing remaining races n+1..N)
 
 After every capture, commits and pushes `data/live_odds_{YYYY-MM-DD}_{ST|HV}.json` to GitHub.
@@ -205,13 +205,15 @@ def init_or_load_json(race_date, venue, discovered_races):
         return path, data
 
     races_dict = {}
-    for r in sorted(discovered_races, key=lambda x: int(x.get("no", 0))):
-        rno = str(int(r["no"]))
+    valid_races = [r for r in (discovered_races or []) if str(r.get("no") or "").strip().isdigit()]
+    for r in sorted(valid_races, key=lambda x: int(str(x["no"]).strip())):
+        rno = str(int(str(r["no"]).strip()))
         pt = parse_hhmm(r.get("postTime")) or "12:30"
         latest_runners = []
-        for x in sorted(r.get("runners") or [], key=lambda y: int(y.get("no", 0))):
+        valid_runners = [y for y in (r.get("runners") or []) if str(y.get("no") or "").strip().isdigit()]
+        for x in sorted(valid_runners, key=lambda y: int(str(y["no"]).strip())):
             latest_runners.append({
-                "horse_no": int(x["no"]),
+                "horse_no": int(str(x["no"]).strip()),
                 "horse_name": x.get("name_ch") or x.get("name_en") or "",
                 "win_odds": None,
                 "place_odds": None,
@@ -478,6 +480,7 @@ def main():
         pt = post_times[rn]
         events.append((pt - timedelta(minutes=15), f"R{rn}-15m", [rn]))
         events.append((pt - timedelta(minutes=5), f"R{rn}-5m", [rn]))
+        events.append((pt - timedelta(minutes=3), f"R{rn}-3m", [rn]))
         events.append((pt - timedelta(minutes=1), f"R{rn}-1m", [rn]))
     events.sort(key=lambda x: x[0])
 
