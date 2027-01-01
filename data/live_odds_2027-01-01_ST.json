@@ -1,8 +1,8 @@
 {
   "race_date": "2027-01-01",
   "venue": "ST",
-  "updated_at": "2027-01-01T12:27:08+08:00",
-  "last_trigger_tag": "R3-3m",
+  "updated_at": "2027-01-01T12:27:10+08:00",
+  "last_trigger_tag": "R4-3m",
   "next_race_no": 1,
   "races": {
     "1": {
@@ -1648,6 +1648,97 @@
               "4-12": 6.3
             }
           }
+        },
+        "R4-3m": {
+          "captured_at": "2027-01-01T12:27:10+08:00",
+          "hkjc_updated_at": "2027-01-01T12:26:48.605+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 18.0,
+              "pla": 4.5
+            },
+            "2": {
+              "win": 19.0,
+              "pla": 4.7
+            },
+            "3": {
+              "win": 8.7,
+              "pla": 4.5
+            },
+            "4": {
+              "win": 4.2,
+              "pla": 1.9
+            },
+            "5": {
+              "win": 44.0,
+              "pla": 9.8
+            },
+            "6": {
+              "win": 77.0,
+              "pla": 17.0
+            },
+            "7": {
+              "win": 13.0,
+              "pla": 3.3
+            },
+            "8": {
+              "win": 81.0,
+              "pla": 16.0
+            },
+            "9": {
+              "win": 12.0,
+              "pla": 3.7
+            },
+            "10": {
+              "win": 7.1,
+              "pla": 2.7
+            },
+            "11": {
+              "win": 8.3,
+              "pla": 2.7
+            },
+            "12": {
+              "win": 7.1,
+              "pla": 2.4
+            },
+            "13": {
+              "win": 10.0,
+              "pla": 2.8
+            },
+            "14": {
+              "win": 19.0,
+              "pla": 5.2
+            }
+          },
+          "top4_q_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              10,
+              3,
+              12
+            ],
+            "pairs": {
+              "4-10": 13.0,
+              "4-3": 16.0,
+              "4-12": 16.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 4,
+            "top4": [
+              4,
+              10,
+              3,
+              12
+            ],
+            "pairs": {
+              "4-10": 5.7,
+              "4-3": 7.0,
+              "4-12": 6.3
+            }
+          }
         }
       },
       "latest_runners": [
@@ -1663,7 +1754,7 @@
           "horse_no": 2,
           "horse_name": "雙贏",
           "win_odds": 19.0,
-          "place_odds": 4.6,
+          "place_odds": 4.7,
           "win_drop_vs_0300_pct": -5.0,
           "win_drop_vs_t15_pct": null
         },
@@ -1671,7 +1762,7 @@
           "horse_no": 3,
           "horse_name": "澄心知遇",
           "win_odds": 8.7,
-          "place_odds": 4.6,
+          "place_odds": 4.5,
           "win_drop_vs_0300_pct": 20.8,
           "win_drop_vs_t15_pct": null
         },
@@ -1687,7 +1778,7 @@
           "horse_no": 5,
           "horse_name": "本領多好",
           "win_odds": 44.0,
-          "place_odds": 9.7,
+          "place_odds": 9.8,
           "win_drop_vs_0300_pct": 15.8,
           "win_drop_vs_t15_pct": null
         },
@@ -1695,7 +1786,7 @@
           "horse_no": 6,
           "horse_name": "奪寶奇兵",
           "win_odds": 77.0,
-          "place_odds": 16.0,
+          "place_odds": 17.0,
           "win_drop_vs_0300_pct": 24.2,
           "win_drop_vs_t15_pct": null
         },
@@ -1719,7 +1810,7 @@
           "horse_no": 9,
           "horse_name": "浪漫老撾",
           "win_odds": 12.0,
-          "place_odds": 3.8,
+          "place_odds": 3.7,
           "win_drop_vs_0300_pct": 9.1,
           "win_drop_vs_t15_pct": null
         },
@@ -1787,7 +1878,7 @@
           12
         ],
         "pairs": {
-          "4-10": 5.8,
+          "4-10": 5.7,
           "4-3": 7.0,
           "4-12": 6.3
         }
