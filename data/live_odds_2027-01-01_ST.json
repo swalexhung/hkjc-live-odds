@@ -1,8 +1,8 @@
 {
   "race_date": "2027-01-01",
   "venue": "ST",
-  "updated_at": "2027-01-01T12:29:15+08:00",
-  "last_trigger_tag": "R7-1m",
+  "updated_at": "2027-01-01T12:29:16+08:00",
+  "last_trigger_tag": "R8-1m",
   "next_race_no": 1,
   "races": {
     "1": {
@@ -4300,6 +4300,73 @@
               "7-5": 4.9
             }
           }
+        },
+        "R8-1m": {
+          "captured_at": "2027-01-01T12:29:16+08:00",
+          "hkjc_updated_at": "2027-01-01T12:27:14.221+08:00",
+          "sell_status": "START_SELL",
+          "runners": {
+            "1": {
+              "win": 6.9,
+              "pla": 2.7
+            },
+            "2": {
+              "win": 11.0,
+              "pla": 3.0
+            },
+            "3": {
+              "win": 3.2,
+              "pla": 1.6
+            },
+            "4": {
+              "win": 10.0,
+              "pla": 2.8
+            },
+            "5": {
+              "win": 8.0,
+              "pla": 1.7
+            },
+            "6": {
+              "win": 10.0,
+              "pla": 2.6
+            },
+            "7": {
+              "win": 3.6,
+              "pla": 1.5
+            },
+            "8": {
+              "win": 12.0,
+              "pla": 2.9
+            }
+          },
+          "top4_q_odds": {
+            "banker": 7,
+            "top4": [
+              7,
+              3,
+              1,
+              5
+            ],
+            "pairs": {
+              "7-3": 4.5,
+              "7-1": 12.0,
+              "7-5": 14.0
+            }
+          },
+          "top4_qp_odds": {
+            "banker": 7,
+            "top4": [
+              7,
+              3,
+              1,
+              5
+            ],
+            "pairs": {
+              "7-3": 2.1,
+              "7-1": 4.2,
+              "7-5": 4.9
+            }
+          }
         }
       },
       "latest_runners": [
@@ -4307,7 +4374,7 @@
           "horse_no": 1,
           "horse_name": "翠紅",
           "win_odds": 6.9,
-          "place_odds": 2.6,
+          "place_odds": 2.7,
           "win_drop_vs_0300_pct": 9.5,
           "win_drop_vs_t15_pct": null
         },
@@ -4347,7 +4414,7 @@
           "horse_no": 6,
           "horse_name": "玩笑",
           "win_odds": 10.0,
-          "place_odds": 2.5,
+          "place_odds": 2.6,
           "win_drop_vs_0300_pct": -9.1,
           "win_drop_vs_t15_pct": null
         },
@@ -4362,9 +4429,9 @@
         {
           "horse_no": 8,
           "horse_name": "友瑩亮",
-          "win_odds": 11.0,
+          "win_odds": 12.0,
           "place_odds": 2.9,
-          "win_drop_vs_0300_pct": -15.4,
+          "win_drop_vs_0300_pct": -7.7,
           "win_drop_vs_t15_pct": null
         }
       ],
